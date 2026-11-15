@@ -1,0 +1,3587 @@
+<!DOCTYPE html>
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Document</title>
+</head>
+<body>
+
+</body>
+</html>
+<html lang="en" xmlns="http://www.w3.org/1999/html">
+<head>
+    <meta charset="UTF-8">
+    <title>CourtLine-школа тенниса</title>
+    <link rel="stylesheet" href="/static/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+<header>
+  <div class="top-header">
+    <div class="logo">
+      <img src="/static/photo/лого.png" alt="CourtLine">
+    </div>
+<nav>
+    <a href="/" class="{% if section == 'home' %}active{% endif %}">ГЛАВНАЯ</a>
+    <a href="/individual" class="{% if section == 'individual' %}active{% endif %}">ИНДИВИДУАЛЬНЫЕ</a>
+    <a href="/group" class="{% if section == 'group' %}active{% endif %}">ГРУППОВЫЕ</a>
+    <a href="/padel" class="{% if section == 'padel' %}active{% endif %}">ПАДЕЛ</a>
+    <a href="/corporate" class="{% if section == 'corporate' %}active{% endif %}">КОРПОРАТИВНЫЕ</a>
+    <a href="/events" class="{% if section == 'events' %}active{% endif %}">МЕРОПРИЯТИЯ</a>
+</nav>
+    <div class="burger">
+        <span></span>
+        <span></span>
+        <span></span>
+    </div>
+    <div class="phone">
+      <h3>+7 (910) 008-00-31</h3>
+      <p>Пн-Вс, 8:00-23:00</p>
+    </div>
+  </div>
+</header>
+{% if section == 'home' %}
+<div class="line"></div>
+    <div class="bottom-menu">
+    <a href="#offers-link">Выгодные предложения</a>
+    <a href="#certificate-link">Сертификаты</a>
+    <a href="#reviews-link">Отзывы</a>
+    <a href="#telegramm-link">Контакты</a>
+</div>
+<section class="hero">
+  <div class="hero-content">
+    <div class="subtitle">
+      ШКОЛА <span class="green">БОЛЬШОГО ТЕННИСА И ПАДЕЛ</span> В САМАРЕ
+    </div>
+    <div class="title">
+      ПРОФЕССИОНАЛЬНОЕ ОБУЧЕНИЕ ДЛЯ ДЕТЕЙ И ВЗРОСЛЫХ
+    </div>
+    <div class="trial">
+      ПРОБНАЯ ТРЕНИРОВКА<br>
+      С <span class="green">СУПЕРВЫГОДОЙ</span>
+    </div>
+    <div class="btn-row">
+      <button class="hero-btn" id="openHeroModal">
+        Записаться на пробное занятие
+      </button>
+      <div class="price">
+        1900 ₽
+        <span class="old-price">3250 ₽</span>
+      </div>
+    </div>
+  </div>
+    </section>
+<section class="events">
+  <h2 class="events-title">БЛИЖАЙШИЕ СОБЫТИЯ</h2>
+  <div class="events-wrapper">
+    <div class="event-card">
+      <img src="/static/photo/турниры.jpg" alt="">
+      <div class="card-overlay">
+        <h3>ТУРНИРНЫЕ ВОСКРЕСЕНЬЯ</h3>
+        <p>20 И 27 декабря</p>
+        <button>Подробнее</button>
+      </div>
+    </div>
+    <div class="event-card">
+      <img src="/static/photo/казань.jpg" alt="">
+      <div class="card-overlay">
+        <h3>КАЗАНЬ</h3>
+        <p>20–23 января</p>
+        <button>Подробнее</button>
+      </div>
+    </div>
+    <div class="event-card">
+      <img src="/static/photo/др-мероприятия.jpg" alt="">
+      <div class="card-overlay">
+        <h3>ДРУГИЕ МЕРОПРИЯТИЯ</h3>
+        <a href="/events"><button>ПОДРОБНЕЕ</button></a>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="about">
+    <div class="container">
+        <div class="about-wrapper">
+            <div class="about-image">
+                <img src="/static/photo/ятренер.png" alt="Основательница">
+            </div>
+            <div class="about-text">
+                <h2>Основательница школы большого-<br>
+                    тенниса «CourtLine»—<br>
+                    Елена!<br>
+                </h2>
+                <p>
+                    Елена является основательницей школы большого тенниса и падела «CourtLine».
+                    Занимается теннисом более 10 лет. 3 из них в роли тренера.
+                    Елена- мастер спорта, победитель и призер международных турниров ITF, WTA.
+                    <br>
+                    В школе тенниса «CourtLine» мы приветствуем как новичков, так и игроков с опытом. Наши гибкие
+                    тренировочные программы позволяют легко вписать занятия в ваш график. Главная наша цель — чтобы
+                    вам нравилось заниматься теннисом!"
+                </p>
+            </div>
+        </div>
+        <div class="about-banner">
+            <p>
+                МЫ - БОЛЬШЕ, ЧЕМ КЛУБ. МЫ СЕМЬЯ. ВМЕСТЕ ОТМЕЧАЕМ ПОБЕДЫ,
+                ПОДДЕРЖИВАЕМ В СЛОЖНЫЕ МОМЕНТЫ И ВСЕГДА РЯДОМ НА КОРТЕ И ЗА ЕГО ПРЕДЕЛАМИ.
+            </p>
+        </div>
+    </div>
+</section>
+<section class="offers" id="offers-link">
+  <div class="container">
+    <h2 class="offers-title">МЫ ПРЕДЛАГАЕМ</h2>
+    <div class="offers-grid">
+      <div class="offer-card beige">
+        <span>ИНДИВИДУАЛЬНЫЕ И<br>СПЛИТ ТРЕНИРОВКИ</span>
+        <a href="/individual" class="arrow-btn">
+            ↗
+        </a>
+      </div>
+      <div class="offer-card">
+        <span>ГРУППОВЫЕ<br>ТРЕНИРОВКИ</span>
+        <a href="/group" class="arrow-btn">
+            ↗
+        </a>
+      </div>
+      <div class="offer-card beige">
+        <span>КОРПОРАТИВНЫЙ<br>ТЕННИС</span>
+       <a href="/corporate" class="arrow-btn">
+            ↗
+       </a>
+      </div>
+      <div class="offer-card">
+        <span>КЭМПЫ, ТУРНИРЫ</span>
+        <a href="/events" class="arrow-btn">
+            ↗
+        </a>
+      </div>
+      <div class="offer-card beige">
+        <span>ПАДЛ</span>
+        <a href="/padel" class="arrow-btn">
+            ↗
+        </a>
+      </div>
+      <div class="offer-card">
+        <span>МЕРОПРИЯТИЯ</span>
+       <a href="/events" class="arrow-btn">
+            ↗
+       </a>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="gallery">
+    <h2 class="gallery-title">СВОИ В CourtLine УЗНАЮТ СВОИХ</h2>
+    <div class="swiper gallery-slider">
+        <div class="swiper-wrapper">
+            <div class="swiper-slide">
+                <img src="/static/photo/карусель2.jpeg" alt="">
+            </div>
+            <div class="swiper-slide">
+                <img src="/static/photo/карусель5.jpeg" alt="">
+            </div>
+            <div class="swiper-slide">
+                <img src="/static/photo/карусель6.jpeg" alt="">
+            </div>
+            <div class="swiper-slide">
+                <img src="/static/photo/карусель9.jpeg" alt="">
+            </div>
+            <div class="swiper-slide">
+                <img src="/static/photo/карусель.jpeg" alt="">
+            </div>
+            <div class="swiper-slide">
+                <img src="/static/photo/карусель11.jpeg" alt="">
+            </div>
+        </div>
+        <div class="swiper-button-prev"></div>
+        <div class="swiper-button-next"></div>
+    </div>
+</section>
+<section class="values">
+        <div class="container">
+            <h2 class="values-title">НАШИ ЦЕННОСТИ</h2>
+            <div class="about-values">
+                <div class="values-text">
+                    <ul class="menu">
+                        <li>
+                            <h4>КОМЬЮНИТИ</h4>
+                            <p class="desc">Мы создаем пространство<br>для общения и поддержки</p>
+                        </li>
+                        <li>
+                            <h4>ПЕРСОНАЛЬНЫЕ РЕШЕНИЯ</h4>
+                             <p class="desc">Подбираем локацию, тренера,<br> формат занятий под вас</p>
+                        </li>
+                        <li>
+                            <h4>СЕРВИС</h4>
+                             <p class="desc">Онлайн-запись, 40+ кортов, гибкое<br>расписание, бесплатный инвентарь -<br>
+                                 все для вашего комфорта</p>
+                        </li>
+                    </ul>
+                </div>
+                <div class="values-image">
+                    <img src="/static/photo/ценности.jpg" alt="ценности">
+                </div>
+            </div>
+        </div>
+    </section>
+<section class="certificate" id="certificate-link">
+    <h1 class="certificate-title">ПОДАРОЧНЫЙ СЕРТИФИКАТ</h1>
+    <div class="certificate-container">
+        <div class="left">
+            <div class="option" data-modal="modal1">
+                <span>ДАРИТЕ ПРОГРЕСС</span>
+                <div class="arrow">↗</div>
+            </div>
+            <div class="option" data-modal="modal2">
+                <span>КАК ХОЧЕТСЯ И <br>СКОЛЬКО ХОЧЕТСЯ</span>
+                <div class="arrow">↗</div>
+            </div>
+            <div class="option" data-modal="modal3">
+                <span>УЧАСТИЕ В КЭМПЕ / ТУРНИРЕ</span>
+                <div class="arrow">↗</div>
+            </div>
+            <p class="description">
+                Сертификат оформляется с персональным посланием и приходит красиво упакованным
+                (электронно или физически).
+            </p>
+        </div>
+        <div class="right">
+            <img src="/static/photo/сертификат.jpg" alt="Сертификат" class="certificate-img">
+        </div>
+    </div>
+</section>
+<h3 class="first-title"> ШКОЛА ТЕННИСА С ДУШОЙ И УДОБСТВОМ</h3>
+<section class="reviews" id="reviews-link">
+    <div class="circle-bg"></div>
+    <h2 class="reviews-title">
+        У НАС ОБУЧАЮТСЯ<br>
+        500 + ВЗРОСЛЫХ<br>
+        И ДЕТЕЙ
+    </h2>
+    <div class="slider">
+        <div class="slider-track" id="track">
+            <div class="reviews-card">
+                <p>Лучшая школа тенниса в Самаре! Тренировалась с разными тренерами - все отличные, Артём и Юля самые лучшие!!
+                    Отличные групповые тренировки по уровню игры, а также индивидуальные занятия, профессиональные
+                    тренера отлично поставили технику с нуля. Классно, что школа регулярно проводит турниры для
+                    любителей. Очень рекомендую!!</p>
+                <span>Дарья</span>
+            </div>
+            <div class="reviews-card">
+                <p>Пришел заниматься теннисом с нуля, за несколько месяцев уже поставили технику, начал нормально
+                    держать мяч. На кортах - отличное место, чтобы освоить этот увлекательный вид спорта. Тренер
+                    быстро нашел ко мне правильный подход и теперь я чувствую прогресс буквально на каждой тренировке</p>
+                <span>Артём</span>
+            </div>
+            <div class="reviews-card">
+                <p>Первый раз в жизни занималась теннисом, но давно хотела. Была на тренировке у Максима, очень
+                    понравилось, так доступно объясняет и показывает, каждый бросок комментирует, что получилось,
+                    что улучшить, это приводит быстро к результату. Отдельный респект за удобство записи и предоставление
+                    ракеток.</p>
+                <span>Елена</span>
+            </div>
+            <div class="reviews-card">
+                <p>Занимаюсь не так давно, но уже могу сказать с уверенностью, что благодаря CourtLine влюбилась в
+                    теннис и с нетерпением жду каждую тренировку! Тренеры все прекрасные, особенно готова рассыпаться
+                    в комплиментах Анне - она невероятная, видно, что горит своим делом и хочет не просто «отработать»,
+                    а максимально зажечь учеников...</p>
+                <span>Ксения</span>
+            </div>
+            <div class="reviews-card">
+                <p>Все отлично) удобная онлайн запись, интересные занятия, после которых видно прогресс, терпеливые
+                    тренера. Плюс здесь организовывают выезды и создают комьюнити среди учеников. Ну кайф же, ну) тот
+                    случай, когда действительно советую!</p>
+                <span>Мария</span>
+            </div>
+            <div class="reviews-card">
+                <p>Лучшая школа тенниса в Самаре! Тренировалась с разными тренерами - все отличные, Артём и Юля самые лучшие!!
+                    Отличные групповые тренировки по уровню игры, а также индивидуальные занятия, профессиональные
+                    тренера отлично поставили технику с нуля. Классно, что школа регулярно проводит турниры для
+                    любителей. Очень рекомендую!!</p>
+                <span>Дарья</span>
+            </div>
+            <div class="reviews-card">
+                <p>Пришел заниматься теннисом с нуля, за несколько месяцев уже поставили технику, начал нормально
+                    держать мяч. На кортах - отличное место, чтобы освоить этот увлекательный вид спорта. Тренер
+                    быстро нашел ко мне правильный подход и теперь я чувствую прогресс буквально на каждой тренировке</p>
+                <span>Артём</span>
+            </div>
+        </div>
+    </div>
+    <a href="https://yandex.ru/maps/?um=constructor%3Afe7829d71a270d64a1696c8ae779a9d1d58b8f4c7cbfc63b9da4fb73c99841ea&source=constructorLink" target="_blank" class="more-btn">
+                    Больше отзывов
+    </a>
+</section>
+<section class="coaches">
+  <div class="container">
+      <h2 class="coaches-title">ТРЕНЕРЫ, КОТОРЫМ ДОВЕРЯЮТ 1000+ УЧЕНИКОВ</h2>
+      <p class="coaches-text">Среди тренеров «CourtLine» есть мастера спорта, кандидаты в мастера спорта. Имеют
+          профильное образование и большой опыт тренерской деятельности</p>
+    <div class="coaches-grid">
+      <div class="card">
+        <img src="/static/photo/тренер1.jpg" alt="Соловьев Артём">
+        <h3>Соловьев Артём</h3>
+        <p class="info">
+          Тренерский стаж с 2020 года<br>
+          Мастер Спорта по теннису
+        </p>
+        <p class="quote">"Мы не проигрываем, мы разыгрываемся"</p>
+        <button class="open-modal"
+            data-title="Соловьев Артём"
+            data-text='
+                <p>Тренерский стаж с 2020 года</p>
+
+                <p>Обо мне:</p>
+                <ul>
+                  <li>Мастер спорта по теннису (МС)</li>
+                  <li>Победитель и призер турниров серии РТТ и ITF</li>
+                  <li>Тренирую детей с 4-х лет и взрослых</li>
+                  <li>Индивидуальный подход к каждому ученику</li>
+                  <li>Языки: русский</li>
+                </ul>
+
+                <p>Образование:</p>
+                <ul>
+                  <li>МГАФК — теория и методика тренировки (теннис)</li>
+                  <li>Сертификат PTR</li>
+                  <li>Сертификат ITF</li>
+                </ul>
+                '>
+                    Подробнее
+        </button>
+        <button class="btn dark open-form"
+            data-coach="Соловьев Артём">
+                Записаться на тренировку
+        </button>
+      </div>
+      <div class="card">
+        <img src="/static/photo/тренер2.jpg" alt="Александрова Юлия">
+        <h3>Александрова Юлия</h3>
+        <p class="info">
+          Тренерский стаж с 2019 года<br>
+          Мастер Спорта РФ (МС)
+        </p>
+        <p class="quote">"Хорошо, но уверена ты можешь еще лучше!"</p>
+        <button class="open-modal"
+            data-title="Александрова Юлия"
+            data-text='
+                <p>Тренерский стаж с 2019 года</p>
+
+                <p>Обо мне:</p>
+                <ul>
+                  <li>Мастер спорта РФ (МС)</li>
+                  <li>Многократный победитель и призер турниров серии РТТ, TE, ITF в одиночном<br> и парном разрядах</li>
+                  <li>Участник турниров серии WTA</li>
+                  <li>ITF «International Tennis Federation» Top 100 Ranking, TE «Tennis Europe» Top 50<br> Ranking, РТТ «Российский Теннисный Тур» Top 10 Ranking</li>
+                  <li>Знания в сфере ОФП и теннисного СФП</li>
+                  <li>Тренирую спортсменов с 10 лет и осознанных любителей тенниса, готовых совершенствовать свою технику</li>
+                  <li>Языки: русский и английский</li>
+                </ul>
+
+                <p>Образование:</p>
+                <ul>
+                  <li>ПССИ «Подольский социально-спортивный институт»</li>
+                  <li>Магистратура МГПУ «Московский городской педагогический университет»</li>
+                  <li>Сертификат International Tennis Federation (ITF)</li>
+                </ul>
+                '>
+                    Подробнее
+        </button>
+        <button class="btn dark open-form"
+            data-coach="Александрова Юлия">
+                Записаться на тренировку
+        </button>
+      </div>
+      <div class="card">
+        <img src="/static/photo/тренер3.jpg" alt="Егорова Анна">
+        <h3>Егорова Анна</h3>
+        <p class="info">
+          Тренерский стаж с 2018 года<br>
+          Кандидат в мастера спорта
+        </p>
+        <p class="quote">"Однажды полюбив теннис, его уже сложно разлюбить"</p>
+        <button class="open-modal"
+            data-title="Егорова Анна"
+            data-text='
+                <p>Тренерский стаж с 2018 года</p>
+
+                <p>Обо мне:</p>
+                <ul>
+                  <li>Кандидат в мастера спорта (КМС)</li>
+                  <li>Участник и победитель турниров РТТ и ТE</li>
+                  <li>Знания в сфере ОФП и теннисного СФП</li>
+                  <li>Большой опыт работы с детьми и взрослыми в индивидуальных, групповых и сплит тренировках</li>
+                  <li>Язык: русский и английский</li>
+                </ul>
+
+                <p>Образование:</p>
+                <ul>
+                  <li>МГУ “Менеджмент”</li>
+                  <li>ГЦОЛИФК “Тренер-преподаватель по теннису”</li>
+                  <li>Вводный курс по программе ITF PT / "Tennis 10s"</li>
+                </ul>
+                '>
+                    Подробнее
+        </button>
+        <button class="btn dark open-form"
+            data-coach="Егорова Анна">
+                Записаться на тренировку
+        </button>
+      </div>
+      <div class="card">
+        <img src="/static/photo/тренер4.jpg" alt="Иванов Максим">
+        <h3>Иванов Максим</h3>
+        <p class="info">
+          Тренерский стаж с 2021 года<br>
+          Мастер Спорта РФ (МС)
+        </p>
+        <p class="quote">"На тренировке мы строим не только удары, но и характер"</p>
+        <button class="open-modal"
+            data-title="Иванов Максим"
+            data-text='
+                <p>Тренерский стаж с 2021 года</p>
+
+                <p>Обо мне:</p>
+                <ul>
+                  <li>Мастер спорта РФ (МС)</li>
+                  <li>Член сборной Узбекистана до 18 лет</li>
+                  <li>Победитель и призер турниров серии USTA, ITF, РТТ в одиночном и парном разрядах</li>
+                  <li>Наивысший рейтинг в ITF 287</li>
+                  <li>Язык: русский и английский</li>
+                </ul>
+
+                <p>Образование:</p>
+                <ul>
+                  <li>МИСиС</li>
+                  <li>ГЦОЛИФК “Тренер-преподаватель по теннису”</li>
+                </ul>
+                '>
+                    Подробнее
+        </button>
+        <button class="btn dark open-form"
+            data-coach="Иванов Максим">
+                Записаться на тренировку
+        </button>
+      </div>
+      <div class="card">
+        <img src="/static/photo/тренер5.jpg" alt="Волкова Алина">
+        <h3>Волкова Алина</h3>
+        <p class="info">
+          Тренерский стаж с 2022 года<br>
+          Кандидат в мастера спорта
+        </p>
+        <p class="quote">“Лучший путь к успеху - это влюбиться в то, что ты делаешь”</p>
+        <button class="open-modal"
+            data-title="Волкова Алина"
+            data-text='
+                <p>Тренерский стаж с 2022 года</p>
+
+                <p>Обо мне:</p>
+                <ul>
+                  <li>Экс 3 ракетка России до 17-ти лет</li>
+                  <li>КМС в одиночном и парном разряде</li>
+                  <li>Проходила обучение в академии им. Озерова на бюджетной основе</li>
+                  <li>2 года преподавала в Черногории</li>
+                  <li>Язык: русский и английский</li>
+                </ul>
+
+                <p>Образование:</p>
+                <ul>
+                  <li>Магистратура МГПУ «Московский городской педагогический университет»</li>
+                </ul>
+                '>
+                    Подробнее
+        </button>
+        <button class="btn dark open-form"
+            data-coach="Волкова Алина">
+                Записаться на тренировку
+        </button>
+      </div>
+      <div class="card">
+        <img src="/static/photo/тренер6.jpg" alt="Смирнов Владимир">
+        <h3>Смирнов Владимир</h3>
+        <p class="info">
+          Тренерский стаж с 2020 года<br>
+          Кандидат в мастера спорта
+        </p>
+        <p class="quote">“Моя задача — не просто научить играть, а помочь полюбить процесс и поверить в себя”</p>
+        <button class="open-modal"
+            data-title="Смирнов Владимир"
+            data-text='
+                <p>Тренерский стаж с 2020 года</p>
+
+                <p>Обо мне:</p>
+                <ul>
+                  <li>Кандидат в Мастера спорта (КМС)</li>
+                  <li>Победитель и призер турниров РТТ, ТЕ, ITF</li>
+                  <li>Член экспериментальной сборной Росиии</li>
+                  <li>Экс топ-10 ракетка России</li>
+                  <li>Доводил с нуля взрослых игроков до турниров уровня Amateur и выигрывал вместе с ними</li>
+                  <li>Язык: русский и английский</li>
+                </ul>
+
+                <p>Образование:</p>
+                <ul>
+                  <li>Обучается в РГУФКСиТ</li>
+                </ul>
+                '>
+                    Подробнее
+        </button>
+        <button class="btn dark open-form"
+            data-coach="Смирнов Владимир">
+                Записаться на тренировку
+        </button>
+      </div>
+      <div class="card">
+        <img src="/static/photo/тренер7.jpg" alt="Морозова Екатерина">
+        <h3>Морозова Екатерина</h3>
+        <p class="info">
+          Тренерский стаж с 2023 года<br>
+          Кандидат в мастера спорта
+        </p>
+        <p class="quote">"Сильный игрок — это не тот, кто не падает, а тот, кто каждый раз поднимается"</p>
+        <button class="open-modal"
+            data-title="Морозова Екатерина"
+            data-text='
+                <p>Тренерский стаж с 2023 года</p>
+
+                <p>Обо мне:</p>
+                <ul>
+                  <li>Кандидат в Мастера спорта (КМС)</li>
+                  <li>Многократный победитель и призёр турниров РТТ в одиночном и парном разрядах</li>
+                  <li>Индивидуальный подход и выстраивание доверительных отношении с каждым учеником</li>
+                  <li>Язык: русский и английский</li>
+                </ul>
+
+                <p>Образование:</p>
+                <ul>
+                  <li>МГИМО Факультет прикладной экономики и коммерции</li>
+                </ul>
+                '>
+                    Подробнее
+        </button>
+        <button class="btn dark open-form"
+            data-coach="Морозова Екатерина">
+                Записаться на тренировку
+        </button>
+      </div>
+      <div class="card">
+        <img src="/static/photo/тренер8.jpg" alt="Кузнецов Сергей">
+        <h3>Кузнецов Сергей</h3>
+        <p class="info">
+          Тренерский стаж с 2015 года<br>
+          Мастер Спорта РФ (МС)
+        </p>
+        <p class="quote">"Теннис учит терпению лучше любой книги"</p>
+        <button class="open-modal"
+            data-title="Кузнецов Сергей"
+            data-text='
+                <p>Тренерский стаж с 2015 года</p>
+
+                <p>Обо мне:</p>
+                <ul>
+                  <li>Мастер Спорта РФ (МС)</li>
+                  <li>Состоял в сборной России по теннису</li>
+                  <li>Многократный победитель турниров РТТ по всей России</li>
+                  <li>Призёр международных соревнований</li>
+                  <li>Экс 2-я ракетка России</li>
+                  <li>Язык: русский и английский</li>
+                </ul>
+
+                <p>Образование:</p>
+                <ul>
+                  <li>ГЦОЛИФК-Российский университет спорта</li>
+                </ul>
+                '>
+                    Подробнее
+        </button>
+       <button class="btn dark open-form"
+            data-coach="Кузнецов Сергей">
+                Записаться на тренировку
+        </button>
+      </div>
+      <div class="card">
+        <img src="/static/photo/тренер9.jpg" alt="Ушаков Вадим">
+        <h3>Ушаков Вадим</h3>
+        <p class="info">
+          Тренерский стаж с 2019 года<br>
+          Кандидат в мастера спорта
+        </p>
+        <p class="quote">"Теннис — это 90% психология и 10% техника, но кажется наоборот"</p>
+        <button class="open-modal"
+            data-title="Ушаков Вадим"
+            data-text='
+                <p>Тренерский стаж с 2019 года</p>
+
+                <p>Обо мне:</p>
+                <ul>
+                  <li>Кандидат в Мастера спорта (КМС)</li>
+                  <li>Состоял в сборной России по теннису</li>
+                  <li>Победитель и призер турниров РТТ, ТЕ, ITF</li>
+                  <li>Призёр международных соревнований</li>
+                  <li>Язык: русский и английский</li>
+                </ul>
+
+                <p>Образование:</p>
+                <ul>
+                  <li>ГЦОЛИФК “Тренер-преподаватель по теннису”</li>
+                </ul>
+                '>
+                    Подробнее
+        </button>
+        <button class="btn dark open-form"
+            data-coach="Ушаков Вадим">
+                Записаться на тренировку
+        </button>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="telegramm" id="telegramm-link">
+        <div class="tg-content">
+            <h2 class="tg-title">«CourtLine»-ШКОЛА ТЕННИСА</h2>
+            <p class="tg-text">Телеграм-пространство для тех, кто любит теннис. Мы учимся,<br>
+                разбираем ошибки, улыбаемся своим промахам и радуемся<br> победам. Всё по-настоящему, с душой и любовью.</p>
+            <a href="https://t.me/aurora_sidus" target="_blank" class="tg-btn">
+                    Перейти в тг-канал
+            </a>
+        </div>
+    </section>
+<section class="question">
+        <div class="question-container">
+            <div class="input-area">
+                <h3 class="input-title">ХОТИТЕ НАЧАТЬ ЗАНИМАТЬСЯ,<br>НО ЕСТЬ ВОПРОСЫ?</h3>
+                <p class="input-text">Оставьте заявку на обратный звонок и мы<br>свяжемся с вами в ближайшее время</p>
+                <form class="feedback-form" action="http://127.0.0.1:8000/send" method="post">
+                    <input type="text" name="name" placeholder="Ваше имя" required>
+                    <input type="tel" name="phone" placeholder="Номер телефона" required>
+                    <input type="text" name="telegram" placeholder="Ник в Telegram" required>
+                    <label class="rules">
+                        <input type="checkbox" required>
+                     Я ознакомлен (-на) и согласен (-на) с офертой
+                    </label>
+                    <button type="submit">Записаться</button>
+                </form>
+            </div>
+            <div class="image-area">
+                <img src="/static/photo/блок-вопросов1 .jpg" alt="Фото 1">
+                <img src="/static/photo/блок-вопросов 2.jpg" alt="Фото 2">
+                <img src="/static/photo/блок-вопросов2.jpg" alt="Фото 3">
+                <img src="/static/photo/блок-вопросов3.jpg" alt="Фото 4">
+            </div>
+        </div>
+    </section>
+<section class="cooperation">
+        <div class="coop-content">
+            <h2 class="coop-title">СОТРУДНИЧЕСТВО</h2>
+            <p class="coop-text">Врывайтесь на корты вместе с нами — мы всегда открыты к новым<br>предложениям.
+                Просто напишите, и мы с радостью обсудим!</p>
+            <div class="coop-buttons">
+                <a href="https://wa.me/+79878154327" class="coop-btn1" target="_blank">
+                    WhatsApp
+                </a>
+            <a href="mailto:gelena200800@gmail.com" class="coop-btn2">
+                    Почта
+            </a>
+            </div>
+        </div>
+    </section>
+{% elif section == 'individual' %}
+<div class="line"></div>
+    <div class="bottom-menu">
+    <a href="#training-link">Стоимсоть</a>
+    <a href="#courts-link">Корты</a>
+    <a href="#month-link">Записаться на тренировку</a>
+    <a href="#FAQ-link">Популярные вопросы</a>
+</div>
+<section class="individualsport">
+    <div class="individual-container">
+        <div class="individual-left">
+            <h2 class="individual-left-text">ИГРА НА <span class="individual-green">ТВОИХ УСЛОВИЯХ</span> -<br><br>
+            индивидуальные и сплит тренировки с максимальным вниманием</h2>
+             <p class="individual-left-text">Тренируйся в своём ритме, с<br> удобным графиком и полным<br> фокусом тренера на твоей игре.</p>
+            <button class="individual-left-btn">Записаться на пробное занятие</button>
+        </div>
+        <div class="individual-right">
+            <div class="individual-right-image">
+                <img src="/static/photo/individual-block.jpg" alt="">
+            </div>
+        </div>
+    </div>
+</section>
+<section class="individual-choice">
+    <div class="choice-container">
+        <h2 class="choice-text">ВЫБИРАЯ <span class="brown">ИНДИВИДУАЛЬНУЮ</span> ТРЕНИРОВКУ, ВЫ ВЫБИРАЕТЕ:</h2>
+        <div class="choice-content">
+            <div class="left-choice">
+             <img src="/static/photo/второйблок.jpg" alt="">
+        </div>
+        <div class="right-choice">
+            <ul class="menu-choice">
+                <li>
+                    <h2>Оптимальный формат</h2>
+                    <p class="desc-choice">Один на один с тренером для максимального результата. 95% наших учеников
+                        отмечают, что видят улучшения уже после 5 занятий.</p>
+                </li>
+                 <li>
+                    <h2>Эффективность</h2>
+                    <p class="desc-choice">Тренер работает над вашей техникой, помогает исправлять ошибки и развивать
+                        сильные стороны. В таком формате личный прогресс игрока на 30% быстрее по сравнению с групповыми занятиями.</p>
+                </li>
+                 <li>
+                    <h2>Комфорт</h2>
+                    <p class="desc-choice">Вы выбираете время, место и даже тренера. Гибкий график позволяет заниматься
+                        без стресса и неудобств.</p>
+                </li>
+                 <li>
+                    <h2>Персональную программу</h2>
+                    <p class="desc-choice">Тренер подстраивает тренировочный план под ваши цели: улучшение техники,
+                        подготовка к турниру или укрепление физической формы. На индивидуальных тренировках 100% времени
+                        посвящено только вашему прогрессу.</p>
+                </li>
+            </ul>
+        </div>
+        </div>
+    </div>
+</section>
+<section class="training" id="training-link">
+    <div class="training-container">
+        <div class="training-grid">
+            <div class="training text-card">
+                <h2>
+                    ИНДИВИДУАЛЬНЫЕ ТРЕНИРОВКИ — ВАШ
+                    <span>ПЕРСОНАЛЬНЫЙ ПУТЬ</span>
+                    К МАСТЕРСТВУ
+                </h2>
+                <p>
+                    Занимайтесь с тренером персонально и получите максимум пользы от занятий теннисом
+                </p>
+            </div>
+            <div class="training image-card">
+                <img src="/static/photo/тренировка11.jpg" alt="">
+                <div class="training-overlay">
+                    <h3>ИНДИВИДУАЛЬНЫЕ ТРЕНИРОВКИ</h3>
+                    <button id="openModall">Выбрать абонемент</button>
+                    <div class="training-price">3.200 ₽</div>
+                </div>
+            </div>
+            <div class="training image-card">
+                <img src="/static/photo/сплит-тренировка.jpg" alt="">
+                <div class="training-overlay">
+                    <h3>СПЛИТ-ТРЕНИРОВКИ</h3>
+                    <button id="openModalll">Выбрать абонемент</button>
+                    <div class="training-price">4.000 ₽ <span>за двоих</span></div>
+                </div>
+            </div>
+            <div class="training text-card">
+                <h2>
+                    СПЛИТ ТРЕНИРОВКИ — ПОБЕЖДАЙТЕ
+                    <span>ВМЕСТЕ</span>
+                </h2>
+                <p>
+                    Тренер + 2 игрока: занимайтесь на индивидуальных тренировках вместе со своим другом или второй половинкой
+                </p>
+            </div>
+        </div>
+    </div>
+</section>
+<section class="courts" id="courts-link">
+    <div class="courts-container">
+        <h2 class="courts-h2title">НАШИ ТЕННИСНЫЕ КОРТЫ В САМАРЕ</h2>
+        <p class="courts-text">Имеют парковку на территории, качественное покрытие, а также удобные раздевалки и душ</p>
+        <div class="courts-tabs">
+            <button onclick="changeCourt('msc-shosse')">Московское шоссе,395</button>
+            <button onclick="changeCourt('novo-sad')">Ново-Садовая,8A</button>
+            <button onclick="changeCourt('stachan')">Стаханковский пр-д,17</button>
+            <button onclick="changeCourt('molodogvar')">Молодогвардейская,218</button>
+            <button onclick="changeCourt('karbyshev')">Карбышева,61</button>
+            <button onclick="changeCourt('kracnoar')">Красноармейская,138</button>
+            <button onclick="changeCourt('goodOK')">"Гуд'ОК" Красноармейская,131</button>
+        </div>
+        <div class="courts-content">
+            <div class="courts-info">
+                <h3 id="courts-title">Московское шоссе,395</h3>
+                <p id="courts-address">
+                    Московское шоссе,395<br>
+                    Крытые корты<br>
+                    Время: 7:00 - 24:00
+                </p>
+                <div class="courts-btn-reserve">
+                    <button class="courts-reserve" id="modalco">Забронировать корт</button>
+                    <button onclick="location.href='#map-tennis'" class="courts-map">
+                        Посмотреть на карте
+                    </button>
+                </div>
+            </div>
+            <div class="courts-image">
+                <img id="court-img" src="/static/photo/msc-shosse.jpg" alt="">
+            </div>
+        </div>
+    </div>
+</section>
+<section class="coach-quote">
+    <div class="coach-quote-container">
+        <div class="coach-quote-left">
+            <img src="/static/photo/тренер8.jpg" alt="">
+        </div>
+        <div class="coach-quote-right">
+            <p class="coach-quote-text">"Каждый человек имеет свой индивидуальный прогресс, и результаты могут различаться
+                в зависимости от уровня физической формы, мотивации и регулярности тренировок. Однако, через первый
+                месяц тренировок, вы уже можете заметить значительное улучшение и развитие в своей игре."</p>
+        </div>
+    </div>
+</section>
+<section class="certificate">
+    <h1 class="certificate-title">ПОДАРОЧНЫЙ СЕРТИФИКАТ</h1>
+    <div class="certificate-container">
+        <div class="left">
+            <div class="option" data-modal="modal1">
+                <span>ДАРИТЕ ПРОГРЕСС</span>
+                <div class="arrow">↗</div>
+            </div>
+            <div class="option" data-modal="modal2">
+                <span>КАК ХОЧЕТСЯ И <br>СКОЛЬКО ХОЧЕТСЯ</span>
+                <div class="arrow">↗</div>
+            </div>
+            <div class="option" data-modal="modal3">
+                <span>УЧАСТИЕ В КЭМПЕ / ТУРНИРЕ</span>
+                <div class="arrow">↗</div>
+            </div>
+            <p class="description">
+                Сертификат оформляется с персональным посланием и приходит красиво упакованным
+                (электронно или физически).
+            </p>
+        </div>
+        <div class="right">
+            <img src="/static/photo/сертификат.jpg" alt="Сертификат" class="certificate-img">
+        </div>
+    </div>
+</section>
+<section class="month" id="month-link">
+    <div class="month-container">
+        <h2 class="month-text">ЧЕГО ВЫ СМОЖЕТЕ ДОБИТЬСЯ ПОСЛЕ ПЕРВОГО МЕСЯЦА ТРЕНИРОВОК?</h2>
+        <div class="month-content">
+            <div class="left-month">
+                <ul class="menu-month">
+                    <li>Понимание правил и стратегий игры</li>
+                    <li>Усиление ментальной стойкости</li>
+                    <li>Овладение основной техникой</li>
+                    <li>Удержание мяча</li>
+                </ul>
+                <button class="month-btn">Записаться на первое занятие</button>
+            </div>
+            <div class="right-month">
+                <img src="/static/photo/первыймесяц.jpg" alt="">
+            </div>
+        </div>
+    </div>
+</section>
+<section class="FAQ" id="FAQ-link">
+    <h1 class="FAQ-title">Популярные вопросы</h1>
+    <div class="FAQ-container">
+        <div class="FAQ-question">
+            <div class="FAQ-question-title">
+                <h4>Как быстро я увижу прогресс на индивидуальных тренировках?</h4>
+                <span class="plus">+</span>
+            </div>
+            <div class="FAQ-question-content">
+                <div class="FAQ-text">
+                    На индивидуальных занятиях тренер сосредоточен исключительно на вас, что позволяет быстрее исправлять
+                    ошибки и совершенствовать технику. В среднем, наши ученики видят улучшения уже после 5 занятий.
+                </div>
+            </div>
+        </div>
+        <div class="FAQ-question">
+            <div class="FAQ-question-title">
+                <h4>Нужно ли мне что-то брать с собой на занятие?</h4>
+                <span class="plus">+</span>
+            </div>
+            <div class="FAQ-question-content">
+                <div class="FAQ-text">
+                    Для тренировки вам понадобится только удобная спортивная форма и кроссовки. Всё остальное — ракетки,
+                    мячи и вода — мы предоставим на месте.
+                </div>
+            </div>
+        </div>
+        <div class="FAQ-question">
+            <div class="FAQ-question-title">
+                <h4>Есть ли возможность добавить физическую подготовку в программу тренировок?</h4>
+                <span class="plus">+</span>
+            </div>
+            <div class="FAQ-question-content">
+                <div class="FAQ-text">
+                    Да, по вашему запросу тренер может добавить специальные упражнения на развитие силы, выносливости
+                    и гибкости, чтобы улучшить результаты на корте.
+                </div>
+            </div>
+        </div>
+        <div class="FAQ-question">
+            <div class="FAQ-question-title">
+                <h4>Проводите ли вы турниры и клубные мероприятия?</h4>
+                <span class="plus">+</span>
+            </div>
+            <div class="FAQ-question-content">
+                <div class="FAQ-text">
+                    Да, мы регулярно организуем внутренние турниры для наших учеников, а также выездные кемпы.
+                    Это отличная возможность не только отточить свои навыки, но и пообщаться с единомышленниками
+                    в неформальной обстановке. Узнать подробнее по выезду можно здесь
+                </div>
+            </div>
+        </div>
+        <div class="FAQ-question">
+            <div class="FAQ-question-title">
+                <h4>Как проходят индивидуальные тренировки?</h4>
+                <span class="plus">+</span>
+            </div>
+            <div class="FAQ-question-content">
+                <div class="FAQ-text">
+                    Индивидуальные тренировки проходят в формате полного погружения. Тренер анализирует технику,
+                    помогает исправлять ошибки и разрабатывает программу под ваши цели. Уже после нескольких занятий
+                    вы почувствуете уверенность на корте.
+                </div>
+            </div>
+        </div>
+        <div class="FAQ-question">
+            <div class="FAQ-question-title">
+                <h4>Какие гарантии, что я смогу научиться играть в теннис?</h4>
+                <span class="plus">+</span>
+            </div>
+            <div class="FAQ-question-content">
+                <div class="FAQ-text">
+                    Мы выстраиваем программу под ваши цели и уровень подготовки. Даже если вы никогда не держали ракетку
+                    в руках, тренер создаст комфортные условия для обучения, начиная с самых основ. 95% наших учеников
+                    отмечают значительный прогресс уже после первого месяца тренировок.
+                </div>
+            </div>
+        </div>
+        <div class="FAQ-question">
+            <div class="FAQ-question-title">
+                <h4>Могу ли я заниматься в разных локациях?</h4>
+                <span class="plus">+</span>
+            </div>
+            <div class="FAQ-question-content">
+                <div class="FAQ-text">
+                    Да, мы предоставляем гибкость в выборе мест. Вы можете заниматься на любом из наших кортов, а
+                    при необходимости — перенести тренировку в более удобную локацию. Если вы покупаете абонемент и вам
+                    важна гибкость - выбирайте Подвижный абонемент
+                </div>
+            </div>
+        </div>
+        <div class="FAQ-question">
+            <div class="FAQ-question-title">
+                <h4>Можно ли отменить или перенести занятие, если изменились планы?</h4>
+                <span class="plus">+</span>
+            </div>
+            <div class="FAQ-question-content">
+                <div class="FAQ-text">
+                    Да, у нас гибкое расписание. Вы можете перенести тренировку на другое время, если предупредите нас
+                    за 24 часа до её начала. Если возникает форс-мажор, мы стараемся найти компромисс и перенести занятие.
+                </div>
+            </div>
+        </div>
+        <div class="FAQ-question">
+            <div class="FAQ-question-title">
+                <h4>Что делать, если мне не подходит выбранный тренер?</h4>
+                <span class="plus">+</span>
+            </div>
+            <div class="FAQ-question-content">
+                <div class="FAQ-text">
+                    Если после первого занятия вы почувствуете, что тренер не соответствует вашим ожиданиям, мы с
+                    радостью предложим вам другого специалиста. Для нас важно, чтобы вы чувствовали себя комфортно и уверенно.
+                </div>
+            </div>
+        </div>
+        <div class="FAQ-question">
+            <div class="FAQ-question-title">
+                <h4>Что делать, если я хочу тренироваться с партнером или другом?</h4>
+                <span class="plus">+</span>
+            </div>
+            <div class="FAQ-question-content">
+                <div class="FAQ-text">
+                    Вы можете записаться на сплит-тренировку, где тренер будет работать сразу с двумя игроками.
+                    Это отличная возможность развивать навыки в условиях мини-матча и улучшать понимание игровых ситуаций.
+                    Просто напишите нам в <a href="https://wa.me/+79878154327">ватсап</a>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+{% elif section == 'group' %}
+<div class="line"></div>
+    <div class="bottom-menu">
+    <a href="#levels-link">Уровни групп</a>
+    <a href="#price-format-tennis-link">Формат и цены</a>
+    <a href="#footer-link">Контакты</a>
+</div>
+<section class="training-page">
+    <div class="group-training">
+        <div class="group-content">
+            <h3 class="group-content-title">
+                ГРУППОВЫЕ ТРЕНИРОВКИ ПО<br>
+                ТЕННИСУ И ПАДЛУ В САМАРЕ
+            </h3>
+            <p class="group-content-text">
+                Забудьте о скучных залах и строгих правилах
+            </p>
+            <button class="trial-btn">
+                ЗАПИШИТЕСЬ НА<br>
+                ПРОБНОЕ ЗАНЯТИЕ
+            </button>
+        </div>
+    </div>
+    <div class="price-group-block">
+        <div class="price-group">
+            <span class="new-price-group">2.250 ₽</span>
+            <span class="old-price-group">3.250 ₽</span>
+        </div>
+        <button class="main-group-btn">
+            Записаться на пробную тренировку
+        </button>
+    </div>
+</section>
+<section class="education">
+    <div class="education-container">
+        <h2 class="education-title">
+            У НАС ОБУЧАЮТСЯ 500+ ВЗРОСЛЫХ И ДЕТЕЙ
+        </h2>
+        <p class="education-subtitle">
+            63% учеников с нами на протяжении 5 лет
+        </p>
+        <div class="education-grid">
+            <div class="education-card">
+                <img src="/static/photo/icon-list.jpg" alt="">
+                <div>
+                    <h3>
+                        МИНИ ГРУППЫ, ПРОДУМАННЫЕ И ЭФФЕКТИВНЫЕ
+                        ПРОГРАММЫ ТРЕНИРОВОК.
+                    </h3>
+                    <p>
+                        Работаем над построением техники, которая обезопасит
+                        от возможных травм и даст быстрые результаты
+                    </p>
+                </div>
+            </div>
+            <div class="education-card">
+                <img src="/static/photo/icon-coach.jpg" id="coach-small-icon" alt="">
+                <div>
+                    <h3>
+                        ОПЫТНЫЕ И КВАЛИФИЦИРОВАННЫЕ ТРЕНЕРЫ.
+                    </h3>
+                    <p>
+                        Наша цель - ваш результат.
+                    </p>
+                </div>
+            </div>
+            <div class="education-card">
+                <img src="/static/photo/icon-racket.jpg" alt="">
+                <div>
+                    <h3>
+                        ПЕРСОНАЛИЗИРОВАННЫЕ ТРЕНИРОВКИ
+                    </h3>
+                    <p>
+                        Тренер учитывает ваши особенности и цели.
+                    </p>
+                </div>
+            </div>
+            <div class="education-card">
+                <img src="/static/photo/icon-court.jpg" alt="">
+                <div>
+                    <h3>
+                        ЛОКАЦИИ
+                    </h3>
+                    <p>
+                        Занятия проходят в 40 теннисных клубах в Москве,
+                        которые оборудованы всем необходимым.
+                    </p>
+                </div>
+            </div>
+        </div>
+        <button onclick="location.href='#map-tennis'" class="education-location-btn">
+                Выбрать локацию
+        </button>
+    </div>
+</section>
+<section class="levels" id="levels-link">
+    <h2 class="levels-title">УРОВНИ ГРУПП</h2>
+    <div class="levels-content">
+        <div class="levels-image">
+            <img src="/static/photo/levels.jpg" alt="">
+        </div>
+        <div class="levels-buttons">
+            <div class="level-btn beginner">
+                <span>НАЧИНАЮЩАЯ ГРУППА</span>
+                <button class="open-modal" id="arrow"
+                    data-title="Начинающие"
+                    data-text='
+                    <p> Учим с нуля, объясняем всё простыми словами</p><br>
+<p> Только берёте ракетку в руки?</p><br>
+<p>Никогда не играли раньше? Супер! Объясняем с нуля, всё — простыми словами и в комфортном ритме. Формируем базу,
+прививаем уверенность.</p><br>
+
+<p>0-Игрок без опыта игры в теннис, ни разу не был на тренировках ранее или был, но техника ударов не поставлена.</p><br>
+
+<p>1-Игрок знает, как держать ракетку и бить с отскока удары справа и слева, но контроля и стабильности нет.</p><br>
+'>
+                   ↗
+                </button>
+            </div>
+            <div class="level-btn middle">
+                <span>СРЕДНЯЯ ГРУППА</span>
+                <button class="open-modal" id="arrow2"
+                    data-title="Средняя группа"
+                    data-text='
+                    <p>Подтягиваем технику, добавляем динамику</p><br>
+<p>Уже играли, но пока не уверенно?</p>
+<p>Нужно подтянуть технику? Добавим динамики, научим играть красиво и эффективно. Становится интереснее и быстрее.</p><br>
+
+<p>2-Игрок уже начинает чувствовать удары с отскока, может удержать несколько ударов с хафкорта, стабильности и контроля не хватает.</p><br>
+
+<p>3-Игрок может удержать 5-6 ударов с задней линии и уже держит в своем арсенале такие удары, как слета, смеш, подача,
+резаные, но пока ими не пользуется.</p><br>
+'>
+                   ↗
+                </button>
+            </div>
+            <div class="level-btn playing">
+                <span>ИГРАЮЩАЯ ГРУППА</span>
+                <button class="open-modal" id="arrow3"
+                    data-title="Играющая группа"
+                    data-text='
+                    <p>Уже уверенно держите ракетку, прокачиваем игру</p><br>
+<p>Ракетку держите уверенно.</p>
+<p>Играете регулярно. Будем оттачивать технику, укреплять уверенность и усиливать тактику.
+Прокачиваем осознанную игру.</p><br>
+
+<p>4-Игрок уже может уверенно держать мяч на задней линии и контролировать ширину ударов, а также старается
+применять удары (слета, смеш и резаные), розыгрыши с подачей еще не отработаны.</p><br>
+
+<p>5-Игрок увереннее чувствует свою игру, применяя резаные удары и выходы к сетке, обводит соперника, атакует
+и завершает розыгрыши, подача достаточно стабильная, но не сильная.</p><br>
+'>
+                   ↗
+                </button>
+            </div>
+            <div class="level-btn advanced">
+                <span>ХОРОШО ИГРАЮЩАЯ ГРУППА</span>
+                <button class="open-modal" id="arrow4"
+                    data-title=" Хорошо играющая группа"
+                    data-text='
+                    <p>Играем с темпом и стратегией</p><br>
+<p>Уже уверенно двигаетесь по корту..</p>
+<p>Любите темп и вызов. Добавляем стратегию, вариативность, скорость. Усложняем игру и двигаемся к спортивному уровню.</p><br>
+
+<p>6-Игрок умеет варьировать ширину, глубину и высоту своих ударов, а также с успехом применяет
+(резаные, укороченные, удары слета). В арсенале уже есть первая атакующая подача, а также подает стабильно вторую в корт.</p><br>
+
+<p>7-Игрок овладел всеми техническими и тактическими навыками, дальше идет только оттачивание мастерства.</p><br>
+'>
+                   ↗
+                </button>
+           </div>
+        </div>
+    </div>
+</section>
+<section class="progress">
+    <div class="progress-content">
+        <div class="progress-left">
+            <h2>КАЖДОЕ ЗАНЯТИЕ-ЭТО<br> ШАГ К ПРОГРЕССУ В ИГРЕ.</h2>
+            <p>Начните свой путь в теннисе в атмосфере поддержки и совместного роста! С нами вы сделаете первые шаги
+                к уверенной и динамичной игре.</p>
+            <img src="/static/photo/progress.jpg" alt="">
+        </div>
+        <div class="progress-right">
+            <ul class="green-list">
+                <li>
+                    <h4>Оптимальный формат</h4>
+                    <p>Мини-группа: каждый получает максимум внимания от тренера.</p>
+                </li>
+                <li>
+                    <h4>Эффективность</h4>
+                    <p>Поддержка и соревновательный дух внутри группы ускоряют освоение базовых ударов до 20%.</p>
+                </li>
+                <li>
+                    <h4>Экономия</h4>
+                    <p>Стоимость на 15–30% ниже по сравнению с индивидуальными уроками.</p>
+                </li>
+                <li>
+                    <h4>Гибкое расписание</h4>
+                    <p>Удобное время тренировок без ущемления личного графика.</p>
+                </li>
+            </ul>
+            <button onclick="location.href='#price-format-tennis-link'" class="progress-btn">
+                Выбрать абонемент
+            </button>
+        </div>
+    </div>
+</section>
+<section class="coach-quote">
+    <div class="coach-quote-container">
+        <div class="coach-quote-left">
+            <img src="/static/photo/тренер3.jpg" alt="">
+        </div>
+        <div class="coach-quote-right">
+            <p class="coach-quote-text">"Конечно, каждый человек, который приходит на тренировки желает обучиться игре
+                в теннис и прочувствовать невероятный кайф от своих новых способностей - и мы усердно работаем над этим.
+Но опыт и практика показывают, что в первую очередь люди приходят за атмосферой.
+Позитивной, дружелюбной, мотивирующей и поддерживающей.
+И мы создаем эту атмосферу вместе с вами!"</p>
+        </div>
+    </div>
+</section>
+<section class="price-format" id="price-format-tennis-link">
+    <div class="price-format-container">
+        <h2 class="price-format-title">ФОРМАТ И ЦЕНЫ</h2>
+        <div class="price-format-grid">
+            <div class="price-format-info-card">
+                <h3>
+                    ГИБКИЕ<br>
+                    АБОНЕМЕНТЫ –<br>
+                    ТРЕНИРУЙТЕСЬ,<br>
+                    КОГДА УДОБНО
+                </h3>
+                <p>
+                    Групповые занятия по абонементу дешевле.
+                    Если вы заболели или уехали в отпуск,
+                    можете переносить тренировки, они не
+                    сгорают при отмене за 24 часа
+                </p>
+            </div>
+            <div class="price-format-price-card">
+                <h3>ТРЕНИРОВКИ ПО 1 ЧАСУ</h3>
+                <ul>
+                    <li><strong>Первая тренировка 2 250 ₽</strong></li>
+                    <li>Разовая тренировка 3 750 ₽</li>
+                    <li>Тренировки по абонементу от 3 375 ₽</li>
+                </ul>
+                <div class="price-format-buttons">
+                    <button class="price-format-btn-primary" id="modalform">
+                        Выбрать абонемент
+                    </button>
+                    <button class="price-format-btn-secondary"
+                    data-titledetails=""
+                    data-textdetails='
+                    <div class="column">
+                    <h3>Условия абонемента</h3>
+                    <p> Абонемент может фиксировать за вами выбранный день и время, другим игрокам ваше время не предлагается.</p><br>
+<p> Вы также можете выбирать любой день на неделе из свободных слотов или посещать другие локации в рамках тарифа выбранного абонемента.</p><br>
+<p>Никогда не играли раньше? Супер! Объясняем с нуля, всё — простыми словами и в комфортном ритме. Формируем базу,
+прививаем уверенность.</p><br>
+<p>Активация абонемента происходит при первой тренировке.</p><br><br>
+
+<h3>Срок действия абонемента</h3><br>
+<div class="green-box">
+<strong>14 недели + 1 неделя заморозки</strong>
+</div><br>
+<p>Заморозка дает возможность перенести (заморозить) тренировки на следующий игровой месяц в рамках дополнительной недели.</p><br>
+<ul>
+<li>Абонемент на 4 тренировки дает возможность перенести 1 тренировку.</li>
+<li>Абонемент на 8 тренировок дает возможность перенести 2 тренировки.</li>
+</ul><br>
+<p>Большее количество переносов возможно только по согласованию администратора и в рамках 35 дней срока действия абонемента.</p><br>
+<p>Отыграть тренировки можно на любой локации выбранного тарифа абонемента.</p>
+</div>
+<div class="column">
+<h3>Отмена или перенос тренировок</h3>
+<p>Отмена/перенос тренировки осуществляется при своевременном оповещении за 24 часа. Для удобства за 26 часов до
+тренировки приходит напоминание на WhatsApp.</p><br>
+<p>При отмене меньше чем за 24 часа тренировка оплачивается в полном объеме. В случае форс-мажорных ситуаций стараемся идти навстречу!</p><br><br>
+<h3>Продление абонемента</h3><br>
+<p>Если абонемент заканчивается администратор школы напоминает о продление абонемента.</p><br>
+<p>Если вы принимаете решение не продлевать абонемент на следующий игровой месяц или не выходите на связь - школа может
+предложить ваше место другому игроку.</p><br>
+<div class="green-box">В каждой локации в зависимости от дня недели закреплен определенный тренер.
+В случае отсутствия тренера (отпуск, болезнь, соревнования) тренировку проводит другой тренер школы.</div>
+</div>
+'>
+                   Подробнее
+                </button>
+                </div>
+            </div>
+            <div class="price-format-price-card">
+                <h3>ТРЕНИРОВКИ ПО 1,5 ЧАСА</h3>
+                <ul>
+                    <li><strong>Первая тренировка 3 000 ₽</strong></li>
+                    <li>Разовая тренировка 5 000 ₽</li>
+                    <li>Тренировки по абонементу от 4 500 ₽</li>
+                </ul>
+                <div class="price-format-buttons">
+                    <button class="price-format-btn-primary" id="modalform2">
+                        Выбрать абонемент
+                    </button>
+                    <button class="price-format-btn-secondary"
+                    data-titledetails=""
+                    data-textdetails='
+                    <div class="column">
+                    <h3>Условия абонемента</h3>
+                    <p> Абонемент может фиксировать за вами выбранный день и время, другим игрокам ваше время не предлагается.</p><br>
+<p> Вы также можете выбирать любой день на неделе из свободных слотов или посещать другие локации в рамках тарифа выбранного абонемента.</p><br>
+<p>Никогда не играли раньше? Супер! Объясняем с нуля, всё — простыми словами и в комфортном ритме. Формируем базу,
+прививаем уверенность.</p><br>
+<p>Активация абонемента происходит при первой тренировке.</p><br><br>
+
+<h3>Срок действия абонемента</h3><br>
+<div class="green-box">
+<strong>14 недели + 1 неделя заморозки</strong>
+</div><br>
+<p>Заморозка дает возможность перенести (заморозить) тренировки на следующий игровой месяц в рамках дополнительной недели.</p><br>
+<ul>
+<li>Абонемент на 4 тренировки дает возможность перенести 1 тренировку.</li>
+<li>Абонемент на 8 тренировок дает возможность перенести 2 тренировки.</li>
+</ul><br>
+<p>Большее количество переносов возможно только по согласованию администратора и в рамках 35 дней срока действия абонемента.</p><br>
+<p>Отыграть тренировки можно на любой локации выбранного тарифа абонемента.</p>
+</div>
+<div class="column">
+<h3>Отмена или перенос тренировок</h3>
+<p>Отмена/перенос тренировки осуществляется при своевременном оповещении за 24 часа. Для удобства за 26 часов до
+тренировки приходит напоминание на WhatsApp.</p><br>
+<p>При отмене меньше чем за 24 часа тренировка оплачивается в полном объеме. В случае форс-мажорных ситуаций стараемся идти навстречу!</p><br><br>
+<h3>Продление абонемента</h3><br>
+<p>Если абонемент заканчивается администратор школы напоминает о продление абонемента.</p><br>
+<p>Если вы принимаете решение не продлевать абонемент на следующий игровой месяц или не выходите на связь - школа может
+предложить ваше место другому игроку.</p><br>
+<div class="green-box">В каждой локации в зависимости от дня недели закреплен определенный тренер.
+В случае отсутствия тренера (отпуск, болезнь, соревнования) тренировку проводит другой тренер школы.</div>
+</div>
+'>
+                   Подробнее
+                </button>
+                </div>
+            </div>
+            <div class="price-format-image-card">
+                <img src="/static/photo/format.jpg" alt="">
+                <p>
+                    В стоимость включена аренда корта и прочие расходы
+                </p>
+            </div>
+        </div>
+    </div>
+</section>
+<section class="FAQ">
+    <h1 class="FAQ-title">Популярные вопросы</h1>
+    <div class="FAQ-container">
+        <div class="FAQ-question">
+            <div class="FAQ-question-title">
+                <h4>Как мне понять, какой у меня уровень игры?</h4>
+                <span class="plus">+</span>
+            </div>
+            <div class="FAQ-question-content">
+                <div class="FAQ-text">
+                    На первой пробной тренировке тренер проведёт небольшое тестирование, чтобы определить ваш уровень
+                    и предложить оптимальную группу.
+                </div>
+            </div>
+        </div>
+        <div class="FAQ-question">
+            <div class="FAQ-question-title">
+                <h4>Что делать, если я не смогу прийти на тренировку?</h4>
+                <span class="plus">+</span>
+            </div>
+            <div class="FAQ-question-content">
+                <div class="FAQ-text">
+                    Если у вас не получается прийти на тренировку, вы можете её отменить за 24 часа. Тогда ваша
+                    тренировка не пропадёт, и её можно отыграть в другой день или перенести на следующий месяц.
+                    В случае отмены менее чем за 24 часа тренировка сгорает, но мы максимально стараемся сохранить
+                    ваши занятия, и в некоторых случаях удаётся её перенести.
+                </div>
+            </div>
+        </div>
+        <div class="FAQ-question">
+            <div class="FAQ-question-title">
+                <h4>Проходят ли у вас спортивные сборы?</h4>
+                <span class="plus">+</span>
+            </div>
+            <div class="FAQ-question-content">
+                <div class="FAQ-text">
+                    Да, в нашей школе проходят 2 раза в год выездные сборы за рубежом и 4 раза в году выездные сборы
+                    в Подмосковье. Если вы хотите первым узнать о планируемых выездах, присоединяйтесь к нашему
+                    Telegram - каналу: https://t.me/aurora_sidus
+                </div>
+            </div>
+        </div>
+        <div class="FAQ-question">
+            <div class="FAQ-question-title">
+                <h4>Есть ли противопоказания к занятиям по теннису?</h4>
+                <span class="plus">+</span>
+            </div>
+            <div class="FAQ-question-content">
+                <div class="FAQ-text">
+                    Как и в любом виде спорта, противопоказания есть. Впрочем, их не очень много.
+какая-либо болезнь опорно-двигательного аппарата, а также мышечной, суставной и соединительной ткани;
+межпозвоночная грыжа,
+невралгия;
+болезни сердца и сосудов, гипертония;
+язва желудка;
+прогрессирующая близорукость.
+Конечно, это всё индивидуально. В большинстве случаев даже с такими заболеваниями заниматься теннисом можно, но лучше
+перед началом тренировок проконсультироваться с врачом.
+                </div>
+            </div>
+        </div>
+        <div class="FAQ-question">
+            <div class="FAQ-question-title">
+                <h4>А можно ли поиграть компанией или провести мероприятие?</h4>
+                <span class="plus">+</span>
+            </div>
+            <div class="FAQ-question-content">
+                <div class="FAQ-text">
+                    Конечно! Мы проводим яркие теннисные ивенты для ваших бизнес-партнёров и друзей.
+                    Устраиваем турниры для крупного бизнеса и частных лиц, подробнее на странице корпоративных ивентов.
+                </div>
+            </div>
+        </div>
+        <div class="FAQ-question">
+            <div class="FAQ-question-title">
+                <h4>Я никогда не играл в теннис, какую тренировку мне лучше взять: индивидуальную или групповую?</h4>
+                <span class="plus">+</span>
+            </div>
+            <div class="FAQ-question-content">
+                <div class="FAQ-text">
+                    Если никогда не играли в теннис, лучше сначала взять одну или несколько индивидуальных занятий,
+                    где тренер сможет проработать с вами все технические моменты. А потом вы можете их закреплять
+                    на групповых тренировках.
+                </div>
+            </div>
+        </div>
+        <div class="FAQ-question">
+            <div class="FAQ-question-title">
+                <h4>Сколько человек на групповых тренировках?</h4>
+                <span class="plus">+</span>
+            </div>
+            <div class="FAQ-question-content">
+                <div class="FAQ-text">
+                    Групповые тренировки формируем до 4-х человек. Мы намеренно не наполняем группы количеством
+                    6 человек, так как в этом случае у тренера не будет возможности проследить за качеством
+                    выполнения ударов всех игроков. Следствием этого игрок может выполнять и закреплять удар
+                    с ошибками. Таких ситуаций можно избежать, когда на корте 4 игрока
+                </div>
+            </div>
+        </div>
+        <div class="FAQ-question">
+            <div class="FAQ-question-title">
+                <h4>Сколько раз в неделю нужно заниматься теннисом?</h4>
+                <span class="plus">+</span>
+            </div>
+            <div class="FAQ-question-content">
+                <div class="FAQ-text">
+                    Конечно, всё зависит от возможностей. Мы рекомендуем заниматься минимум 2 раза в неделю,
+                    так навык быстрее формируется, и вы быстрее сможете добиваться результата.
+                </div>
+            </div>
+        </div>
+        <div class="FAQ-question">
+            <div class="FAQ-question-title">
+                <h4>Мне удобно заниматься на своих кортах рядом с домом, но у вас их нет в списке. Как мне быть?</h4>
+                <span class="plus">+</span>
+            </div>
+            <div class="FAQ-question-content">
+                <div class="FAQ-text">
+                    В нашей школе тренеры готовы приехать на любые теннисные корты, даже если их нет в нашем списке.
+                    Если вам нужна помощь с подбором корта, напишите нашему <a href="https://t.me/aurora_sidus">администратору.</a>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+{% elif section == 'padel' %}
+<div class="line"></div>
+    <div class="bottom-menu">
+    <a href="#price-format-link">Формат и ценны</a>
+    <a href="#padel-club-link">Корт</a>
+    <a href="#coaches-link">Тренеры</a>
+    <a href="#footer-link">Контакты</a>
+</div>
+<section class="training-page">
+    <div class="group-training-padel">
+        <div class="group-content">
+            <h3 class="group-content-title">
+                ПАДЕЛ-ТЕННИС В САМАРЕ-ТРЕНИРОВКИ<br>
+                И ТУРНИРЫ ДЛЯ ВЗРОСЛЫХ
+            </h3>
+            <p class="group-content-text-padel">
+                Попробуйте новый формат тенниса: динамично,<br> просто и по-настоящему захватывающе!
+            </p>
+            <p class="group-content-subtext">
+                Запишитесь на<br> пробное занятие
+            </p>
+            <div class="price-group">
+                <span class="new-price-group-padel">2.400 ₽</span>
+                <span class="old-price-group-padel">3.500 ₽</span>
+            </div>
+            <button class="main-padel-btn">
+                Записаться на пробную тренировку
+            </button>
+        </div>
+    </div>
+</section>
+<section class="progress">
+    <div class="progress-content">
+        <div class="progress-left">
+            <h2>ПАДЕЛ-ЭТО ПРОСТО,<br> ДИНАМИЧНО И ПО-КАЙФУ.</h2>
+            <p>Новый вид тенниса, который захватывает с первых минут.
+Тут не нужно идеально владеть техникой — главное, включиться в игру, почувствовать азарт и движение.
+Каждая подача приносит энергию, а каждая игра — лёгкость и драйв.</p>
+            <img src="/static/photo/kaif.jpg" alt="">
+        </div>
+        <div class="progress-right">
+            <ul class="green-list">
+                <li>
+                    <h4>БЫСТРЫЙ СТАРТ</h4>
+                    <p>Играть в падел можно уже с первой тренировки — техника проста, а удовольствие приходит мгновенно.</p>
+                </li>
+                <li>
+                    <h4>ЭМОЦИИ И АЗАРТ</h4>
+                    <p>Это игра с ритмом, смехом и командным духом. Даже проигрывать здесь весело</p>
+                </li>
+                <li>
+                    <h4>КОМАНДНАЯ ЭНЕРГИЯ</h4>
+                    <p>Играют пара на пару — поддержка партнёра и вовлечение делают каждую минуту на корте живой.</p>
+                </li>
+                <li>
+                    <h4>НОВАЯ АТМОСФЕРА</h4>
+                    <p>Падел — это не просто спорт. Это способ перезагрузиться, пообщаться и почувствовать движение в своём ритме.</p>
+                </li>
+            </ul>
+            <button onclick="location.href='#price-format-link'" class="progress-btn">
+                Выбрать абонемент
+            </button>
+        </div>
+    </div>
+</section>
+<section class="offers-padel">
+  <div class="container">
+    <h2 class="offers-title">МЫ ПРЕДЛАГАЕМ</h2>
+    <div class="offers-grid">
+      <div class="offer-card beige">
+        <span>ИНДИВИДУАЛЬНЫЕ <br>ТРЕНИРОВКИ</span>
+        <div class="arrow-btn">↗</div>
+      </div>
+      <div class="offer-card">
+        <span>ГРУППОВЫЕ<br>ТРЕНИРОВКИ</span>
+        <div class="arrow-btn">↗</div>
+      </div>
+      <div class="offer-card beige">
+        <span>ТУРНИРЫ И ПАДЕЛ-ДНИ</span>
+        <div class="arrow-btn">↗</div>
+      </div>
+      <div class="offer-card">
+        <span>КОРПОРАТИВНЫЙ ПАДЕЛ</span>
+        <div class="arrow-btn">↗</div>
+      </div>
+      <div class="offer-card beige">
+        <span>КЭМПЫ И<br> МЕРОПРИЯТИЯ</span>
+        <div class="arrow-btn">↗</div>
+      </div>
+      <div class="offer-card">
+        <span>СПЛИТ<br> ТРЕНИРОВКИ</span>
+        <div class="arrow-btn">↗</div>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="price-format" id="price-format-link">
+    <div class="price-format-container">
+        <h2 class="price-format-title">ФОРМАТ И ЦЕНЫ</h2>
+        <div class="price-format-grid">
+            <div class="price-format-info-card">
+                <h3>
+                    ГИБКИЕ<br>
+                    АБОНЕМЕНТЫ –<br>
+                    ТРЕНИРУЙТЕСЬ,<br>
+                    КОГДА УДОБНО
+                </h3>
+                <p>
+                    Падел — спорт без жёстких рамок.
+                    Занимайтесь в своём ритме: по разовым тренировкам или абонементам.
+                    Если не получается прийти — тренировка не сгорает при переносе за 24 часа.
+                </p>
+            </div>
+            <div class="price-format-price-card">
+                <h3>ТРЕНИРОВКИ ПО 1 ЧАСУ</h3>
+                <ul>
+                    <li><strong>Первая тренировка 2 400 ₽</strong></li>
+                    <li>Разовая тренировка 4 000 ₽</li>
+                    <li>Тренировки по абонементу от 3 600 ₽</li>
+                </ul>
+                <div class="price-format-buttons">
+                    <button class="price-format-btn-primary" id="modalsubsc">
+                        Выбрать абонемент
+                    </button>
+                    <button class="price-format-btn-secondary"
+                    data-titledetails=""
+                    data-textdetails='
+                    <div class="column">
+                    <h3>Условия абонемента</h3>
+                    <p> Абонемент может фиксировать за вами выбранный день и время, другим игрокам ваше время не предлагается.</p><br>
+<p> Вы также можете выбирать любой день на неделе из свободных слотов или посещать другие локации в рамках тарифа выбранного абонемента.</p><br>
+<p>Никогда не играли раньше? Супер! Объясняем с нуля, всё — простыми словами и в комфортном ритме. Формируем базу,
+прививаем уверенность.</p><br>
+<p>Активация абонемента происходит при первой тренировке.</p><br><br>
+
+<h3>Срок действия абонемента</h3><br>
+<div class="green-box">
+<strong>14 недели + 1 неделя заморозки</strong>
+</div><br>
+<p>Заморозка дает возможность перенести (заморозить) тренировки на следующий игровой месяц в рамках дополнительной недели.</p><br>
+<ul>
+<li>Абонемент на 4 тренировки дает возможность перенести 1 тренировку.</li>
+<li>Абонемент на 8 тренировок дает возможность перенести 2 тренировки.</li>
+</ul><br>
+<p>Большее количество переносов возможно только по согласованию администратора и в рамках 35 дней срока действия абонемента.</p><br>
+<p>Отыграть тренировки можно на любой локации выбранного тарифа абонемента.</p>
+</div>
+<div class="column">
+<h3>Отмена или перенос тренировок</h3>
+<p>Отмена/перенос тренировки осуществляется при своевременном оповещении за 24 часа. Для удобства за 26 часов до
+тренировки приходит напоминание на WhatsApp.</p><br>
+<p>При отмене меньше чем за 24 часа тренировка оплачивается в полном объеме. В случае форс-мажорных ситуаций стараемся идти навстречу!</p><br><br>
+<h3>Продление абонемента</h3><br>
+<p>Если абонемент заканчивается администратор школы напоминает о продление абонемента.</p><br>
+<p>Если вы принимаете решение не продлевать абонемент на следующий игровой месяц или не выходите на связь - школа может
+предложить ваше место другому игроку.</p><br>
+<div class="green-box">В каждой локации в зависимости от дня недели закреплен определенный тренер.
+В случае отсутствия тренера (отпуск, болезнь, соревнования) тренировку проводит другой тренер школы.</div>
+</div>
+'>
+                   Подробнее
+                </button>
+                </div>
+            </div>
+            <div class="price-format-price-card">
+                <h3>ТРЕНИРОВКИ ПО 1,5 ЧАСА</h3>
+                <ul>
+                    <li><strong>Первая тренировка 3 150 ₽</strong></li>
+                    <li>Разовая тренировка 5 250 ₽</li>
+                    <li>Тренировки по абонементу от 4 725 ₽</li>
+                </ul>
+                <div class="price-format-buttons">
+                    <button class="price-format-btn-primary" id="modalsubsc2">
+                        Выбрать абонемент
+                    </button>
+                    <button class="price-format-btn-secondary"
+                    data-titledetails=""
+                    data-textdetails='
+                    <div class="column">
+                    <h3>Условия абонемента</h3>
+                    <p> Абонемент может фиксировать за вами выбранный день и время, другим игрокам ваше время не предлагается.</p><br>
+<p> Вы также можете выбирать любой день на неделе из свободных слотов или посещать другие локации в рамках тарифа выбранного абонемента.</p><br>
+<p>Никогда не играли раньше? Супер! Объясняем с нуля, всё — простыми словами и в комфортном ритме. Формируем базу,
+прививаем уверенность.</p><br>
+<p>Активация абонемента происходит при первой тренировке.</p><br><br>
+
+<h3>Срок действия абонемента</h3><br>
+<div class="green-box">
+<strong>14 недели + 1 неделя заморозки</strong>
+</div><br>
+<p>Заморозка дает возможность перенести (заморозить) тренировки на следующий игровой месяц в рамках дополнительной недели.</p><br>
+<ul>
+<li>Абонемент на 4 тренировки дает возможность перенести 1 тренировку.</li>
+<li>Абонемент на 8 тренировок дает возможность перенести 2 тренировки.</li>
+</ul><br>
+<p>Большее количество переносов возможно только по согласованию администратора и в рамках 35 дней срока действия абонемента.</p><br>
+<p>Отыграть тренировки можно на любой локации выбранного тарифа абонемента.</p>
+</div>
+<div class="column">
+<h3>Отмена или перенос тренировок</h3>
+<p>Отмена/перенос тренировки осуществляется при своевременном оповещении за 24 часа. Для удобства за 26 часов до
+тренировки приходит напоминание на WhatsApp.</p><br>
+<p>При отмене меньше чем за 24 часа тренировка оплачивается в полном объеме. В случае форс-мажорных ситуаций стараемся идти навстречу!</p><br><br>
+<h3>Продление абонемента</h3><br>
+<p>Если абонемент заканчивается администратор школы напоминает о продление абонемента.</p><br>
+<p>Если вы принимаете решение не продлевать абонемент на следующий игровой месяц или не выходите на связь - школа может
+предложить ваше место другому игроку.</p><br>
+<div class="green-box">В каждой локации в зависимости от дня недели закреплен определенный тренер.
+В случае отсутствия тренера (отпуск, болезнь, соревнования) тренировку проводит другой тренер школы.</div>
+</div>
+'>
+                   Подробнее
+                </button>
+                </div>
+            </div>
+            <div class="price-format-info-card">
+                <h3>ПЕРСОНАЛЬНЫЕ И СПЛИТ ТРЕНИРОВКИ</h3>
+                <ul>
+                    <li><strong>Первая тренировка 3 200 ₽</strong></li>
+                    <li>Разовая тренировка 4 000 ₽</li>
+                    <li>Тренировки по абонементу от 3 800 ₽</li>
+                </ul>
+                <div class="price-format-buttons">
+                    <button class="price-format-btn-primary-padel" id="modalsubsc3">
+                        Выбрать абонемент
+                    </button>
+                    <button class="price-format-btn-secondary"
+                    data-titledetails=""
+                    data-textdetails='
+                    <div class="column">
+                    <h3>Условия абонемента</h3>
+                    <p> Абонемент может фиксировать за вами выбранный день и время, другим игрокам ваше время не предлагается.</p><br>
+<p> Вы также можете выбирать любой день на неделе из свободных слотов или посещать другие локации в рамках тарифа выбранного абонемента.</p><br>
+<p>Никогда не играли раньше? Супер! Объясняем с нуля, всё — простыми словами и в комфортном ритме. Формируем базу,
+прививаем уверенность.</p><br>
+<p>Активация абонемента происходит при первой тренировке.</p><br><br>
+
+<h3>Срок действия абонемента</h3><br>
+<div class="green-box">
+<strong>14 недели + 1 неделя заморозки</strong>
+</div><br>
+<p>Заморозка дает возможность перенести (заморозить) тренировки на следующий игровой месяц в рамках дополнительной недели.</p><br>
+<ul>
+<li>Абонемент на 4 тренировки дает возможность перенести 1 тренировку.</li>
+<li>Абонемент на 8 тренировок дает возможность перенести 2 тренировки.</li>
+</ul><br>
+<p>Большее количество переносов возможно только по согласованию администратора и в рамках 35 дней срока действия абонемента.</p><br>
+<p>Отыграть тренировки можно на любой локации выбранного тарифа абонемента.</p>
+</div>
+<div class="column">
+<h3>Отмена или перенос тренировок</h3>
+<p>Отмена/перенос тренировки осуществляется при своевременном оповещении за 24 часа. Для удобства за 26 часов до
+тренировки приходит напоминание на WhatsApp.</p><br>
+<p>При отмене меньше чем за 24 часа тренировка оплачивается в полном объеме. В случае форс-мажорных ситуаций стараемся идти навстречу!</p><br><br>
+<h3>Продление абонемента</h3><br>
+<p>Если абонемент заканчивается администратор школы напоминает о продление абонемента.</p><br>
+<p>Если вы принимаете решение не продлевать абонемент на следующий игровой месяц или не выходите на связь - школа может
+предложить ваше место другому игроку.</p><br>
+<div class="green-box">В каждой локации в зависимости от дня недели закреплен определенный тренер.
+В случае отсутствия тренера (отпуск, болезнь, соревнования) тренировку проводит другой тренер школы.</div>
+</div>
+'>
+                   Подробнее
+                </button>
+            </div>
+        </div>
+            <p>
+                В стоимость включена аренда корта и прочие расходы
+            </p>
+        </div>
+    </div>
+</section>
+<section class="tournaments">
+    <div class="tournaments-container">
+        <h2 class="section-title-tournaments">
+            ТУРНИРЫ И ПАДЕЛ-ДНИ
+        </h2>
+        <div class="tournaments-block">
+            <h3>
+                ТУРНИР - ЭТО ВСЕГДА ВЫЗОВ.
+            </h3>
+            <h4>
+                ВОЗМОЖНОСТЬ ПРОЯВИТЬ СЕБЯ, ИСПЫТАТЬ СВОИ НАВЫКИ И
+                ХАРАКТЕР В УСЛОВИЯХ АЗАРТА И СОРЕВНОВАТЕЛЬНОГО ДУХА.
+            </h4>
+            <p>
+                Присоединяйся к нашим турнирам, чтобы превратить тренировку
+                в яркое событие и усилить свою игру вместе с настоящими
+                единомышленниками!
+            </p>
+            <span>
+                Играем каждый четверг и воскресенье.
+            </span>
+        </div>
+        <div class="tournament-card">
+            <div class="tournaments-card-info">
+                <h3>ТУРНИРЫ ПО 2 ЧАСА</h3>
+                <ul>
+                    <li>Формат: <strong>Amerikano / Mexicano</strong></li>
+                    <li>Стоимость участия: 4 000 ₽</li>
+                    <li>
+                        При регулярном участии (1 раз в неделю)
+                        — 16 000 ₽ / мес
+                    </li>
+                </ul>
+                <div class="tournaments-card-buttons">
+                    <button class="tournaments-join-btn" id="modalto">
+                        Принять участие
+                    </button>
+                    <button class="tournaments-details-btn"
+                    data-titletour="Это не просто соревнования — это уникальный шанс:"
+                    data-texttour='
+                    <p><strong>- Прокачать технику и тактику</strong> под руководством опытных тренеров и в компании сильных
+                    соперников.</p>
+                    <p><strong>- Погрузиться в атмосферу драйва и азарта</strong>, где каждый матч вдохновляет стать лучше.</p>
+                    <p><strong>- Завести полезные знакомства</strong>с игроками, которые помогают расти и поддерживают
+                    твой спортивный настрой.</p>
+                    <p><strong>- Отдохнуть от городской суеты</strong> в стильной, комфортной локации с качественной организацией.</p>
+                    <p><strong>- Получить ценные призы и бонусы</strong>, которые мотивируют держать планку на высоком уровне.</p>
+'>
+                        Подробнее
+                    </button>
+                </div>
+            </div>
+            <div class="tournaments-card-image">
+                <img src="/static/photo/tour.jpg" alt="">
+            </div>
+        </div>
+        <p class="tournaments-bottom-text">
+            Аренда корта и инвентарь уже включены в стоимость.
+        </p>
+    </div>
+</section>
+<section class="padel-club" id="padel-club-link">
+    <div class="padel-club-container">
+        <h2>НАШ ПАДЕЛ КЛУБ В САМАРЕ</h2>
+        <p>Современная площадка с качественным покрытием, комфортной инфраструктурой и атмосферой игры, в которую
+            хочется возвращаться.</p>
+    <div class="padel-club-content">
+        <div class="padel-club-left">
+        <h3>FIRST PADEL CLUB</h3>
+        <div class="padel-club-adress">
+            ул.Лесная,10<br>
+            <strong>Время работы</strong>: 7:00 - 23:00
+        </div>
+        <h4>Форматы занятий:</h4>
+        <ul class="padel-club-format">
+            <li>Индивидуальные и групповые тренировки</li>
+            <li>Любительские турниры и падел-дни</li>
+            <li>Корпоративные программы и игровые форматы 2×2</li>
+        </ul>
+        <br>
+        <h4>Инфраструктура и удобства:</h4>
+        <ul class="padel-club-format">
+            <li>Современные стеклянные корты европейского стандарта</li>
+            <li>Просторные раздевалки (включая VIP-зоны) и душевые</li>
+            <li>Кафе и зоны отдыха для встреч и восстановления между играми</li>
+            <li>Парковка для гостей клуба</li>
+        </ul>
+    </div>
+    <div class="padel-club-right">
+        <img src="/static/photo/padel-club.jpg" alt="">
+        <div class="courts-btn-reserve">
+            <button class="courts-reserve" id="modalco2">Забронировать корт</button>
+            <button onclick="location.href='#map-padel'" class="courts-map">
+                Посмотреть на карте
+            </button>
+        </div>
+    </div>
+    </div>
+    </div>
+</section>
+<section class="coaches" id="coaches-link">
+  <div class="container">
+      <h2 class="coaches-title2">ТРЕНЕРЫ, КОТОРЫМ ДОВЕРЯЮТ 1000+ УЧЕНИКОВ</h2>
+      <p class="coaches-text">Среди тренеров «CourtLine» есть мастера спорта, кандидаты в мастера спорта. Имеют
+          профильное образование и большой опыт тренерской деятельности</p>
+    <div class="coaches-grid">
+      <div class="card">
+        <img src="/static/photo/тренер1.jpg" alt="Соловьев Артём">
+        <h3>Соловьев Артём</h3>
+        <p class="info">
+          Тренерский стаж с 2020 года<br>
+          Мастер Спорта по теннису
+        </p>
+        <p class="quote">"Мы не проигрываем, мы разыгрываемся"</p>
+        <button class="open-modal"
+            data-title="Соловьев Артём"
+            data-text='
+                <p>Тренерский стаж с 2020 года</p>
+
+                <p>Обо мне:</p>
+                <ul>
+                  <li>Мастер спорта по теннису (МС)</li>
+                  <li>Победитель и призер турниров серии РТТ и ITF</li>
+                  <li>Тренирую детей с 4-х лет и взрослых</li>
+                  <li>Индивидуальный подход к каждому ученику</li>
+                  <li>Языки: русский</li>
+                </ul>
+
+                <p>Образование:</p>
+                <ul>
+                  <li>МГАФК — теория и методика тренировки (теннис)</li>
+                  <li>Сертификат PTR</li>
+                  <li>Сертификат ITF</li>
+                </ul>
+                '>
+                    Подробнее
+        </button>
+        <button class="btn dark open-form"
+            data-coach="Соловьев Артём">
+                Записаться на тренировку
+        </button>
+      </div>
+      <div class="card">
+        <img src="/static/photo/тренер2.jpg" alt="Александрова Юлия">
+        <h3>Александрова Юлия</h3>
+        <p class="info">
+          Тренерский стаж с 2019 года<br>
+          Мастер Спорта РФ (МС)
+        </p>
+        <p class="quote">"Хорошо, но уверена ты можешь еще лучше!"</p>
+        <button class="open-modal"
+            data-title="Александрова Юлия"
+            data-text='
+                <p>Тренерский стаж с 2019 года</p>
+
+                <p>Обо мне:</p>
+                <ul>
+                  <li>Мастер спорта РФ (МС)</li>
+                  <li>Многократный победитель и призер турниров серии РТТ, TE, ITF в одиночном<br> и парном разрядах</li>
+                  <li>Участник турниров серии WTA</li>
+                  <li>ITF «International Tennis Federation» Top 100 Ranking, TE «Tennis Europe» Top 50<br> Ranking, РТТ «Российский Теннисный Тур» Top 10 Ranking</li>
+                  <li>Знания в сфере ОФП и теннисного СФП</li>
+                  <li>Тренирую спортсменов с 10 лет и осознанных любителей тенниса, готовых совершенствовать свою технику</li>
+                  <li>Языки: русский и английский</li>
+                </ul>
+
+                <p>Образование:</p>
+                <ul>
+                  <li>ПССИ «Подольский социально-спортивный институт»</li>
+                  <li>Магистратура МГПУ «Московский городской педагогический университет»</li>
+                  <li>Сертификат International Tennis Federation (ITF)</li>
+                </ul>
+                '>
+                    Подробнее
+        </button>
+        <button class="btn dark open-form"
+            data-coach="Александрова Юлия">
+                Записаться на тренировку
+        </button>
+      </div>
+      <div class="card">
+        <img src="/static/photo/тренер3.jpg" alt="Егорова Анна">
+        <h3>Егорова Анна</h3>
+        <p class="info">
+          Тренерский стаж с 2018 года<br>
+          Кандидат в мастера спорта
+        </p>
+        <p class="quote">"Однажды полюбив теннис, его уже сложно разлюбить"</p>
+        <button class="open-modal"
+            data-title="Егорова Анна"
+            data-text='
+                <p>Тренерский стаж с 2018 года</p>
+
+                <p>Обо мне:</p>
+                <ul>
+                  <li>Кандидат в мастера спорта (КМС)</li>
+                  <li>Участник и победитель турниров РТТ и ТE</li>
+                  <li>Знания в сфере ОФП и теннисного СФП</li>
+                  <li>Большой опыт работы с детьми и взрослыми в индивидуальных, групповых и сплит тренировках</li>
+                  <li>Язык: русский и английский</li>
+                </ul>
+
+                <p>Образование:</p>
+                <ul>
+                  <li>МГУ “Менеджмент”</li>
+                  <li>ГЦОЛИФК “Тренер-преподаватель по теннису”</li>
+                  <li>Вводный курс по программе ITF PT / "Tennis 10s"</li>
+                </ul>
+                '>
+                    Подробнее
+        </button>
+        <button class="btn dark open-form"
+            data-coach="Егорова Анна">
+                Записаться на тренировку
+        </button>
+      </div>
+      <div class="card">
+        <img src="/static/photo/тренер4.jpg" alt="Иванов Максим">
+        <h3>Иванов Максим</h3>
+        <p class="info">
+          Тренерский стаж с 2021 года<br>
+          Мастер Спорта РФ (МС)
+        </p>
+        <p class="quote">"На тренировке мы строим не только удары, но и характер"</p>
+        <button class="open-modal"
+            data-title="Иванов Максим"
+            data-text='
+                <p>Тренерский стаж с 2021 года</p>
+
+                <p>Обо мне:</p>
+                <ul>
+                  <li>Мастер спорта РФ (МС)</li>
+                  <li>Член сборной Узбекистана до 18 лет</li>
+                  <li>Победитель и призер турниров серии USTA, ITF, РТТ в одиночном и парном разрядах</li>
+                  <li>Наивысший рейтинг в ITF 287</li>
+                  <li>Язык: русский и английский</li>
+                </ul>
+
+                <p>Образование:</p>
+                <ul>
+                  <li>МИСиС</li>
+                  <li>ГЦОЛИФК “Тренер-преподаватель по теннису”</li>
+                </ul>
+                '>
+                    Подробнее
+        </button>
+        <button class="btn dark open-form"
+            data-coach="Иванов Максим">
+                Записаться на тренировку
+        </button>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="certificate">
+    <h1 class="certificate-title-padel">ПОДАРОЧНЫЙ СЕРТИФИКАТ</h1>
+    <div class="certificate-container">
+        <div class="left">
+            <div class="option" data-modal="modal1">
+                <span>ДАРИТЕ ПРОГРЕСС</span>
+                <div class="arrow">↗</div>
+            </div>
+            <div class="option" data-modal="modal2">
+                <span>КАК ХОЧЕТСЯ И <br>СКОЛЬКО ХОЧЕТСЯ</span>
+                <div class="arrow">↗</div>
+            </div>
+            <div class="option" data-modal="modal3">
+                <span>УЧАСТИЕ В КЭМПЕ / ТУРНИРЕ</span>
+                <div class="arrow">↗</div>
+            </div>
+            <p class="description">
+                Сертификат оформляется с персональным посланием и приходит красиво упакованным
+                (электронно или физически).
+            </p>
+        </div>
+        <div class="right">
+            <img src="/static/photo/сертификат.jpg" alt="Сертификат" class="certificate-img">
+        </div>
+    </div>
+</section>
+<section class="question">
+        <div class="question-container">
+            <div class="input-area">
+                <h3 class="input-title">ХОТИТЕ НАЧАТЬ ЗАНИМАТЬСЯ,<br>НО ЕСТЬ ВОПРОСЫ?</h3>
+                <p class="input-text">Оставьте заявку на обратный звонок и мы<br>свяжемся с вами в ближайшее время</p>
+                <form class="feedback-form" action="http://127.0.0.1:8000/send" method="post">
+                    <input type="text" name="name" placeholder="Ваше имя" required>
+                    <input type="tel" name="phone" placeholder="Номер телефона" required>
+                    <input type="text" name="telegram" placeholder="Ник в Telegram" required>
+                    <label class="rules">
+                        <input type="checkbox" required>
+                     Я ознакомлен (-на) и согласен (-на) с офертой
+                    </label>
+                    <button type="submit">Записаться</button>
+                </form>
+            </div>
+            <div class="image-area-padel">
+                <img src="/static/photo/padel-qestion.jpg" alt="Фото 1">
+                <img src="/static/photo/padel-question2.jpg" alt="Фото 2">
+                <img src="/static/photo/padel-question3.jpg" alt="Фото 3">
+                <img src="/static/photo/padel-question4.jpg" alt="Фото 4">
+            </div>
+        </div>
+    </section>
+{% elif section == 'corporate' %}
+<div class="line"></div>
+    <div class="bottom-menu">
+    <a href="#corporateteam-offers-link">Что мы предлагаем</a>
+    <a href="#corporate-process-link">Комплексное решение</a>
+    <a href="#corporateteam-play-link">Записаться на тренировку</a>
+</div>
+<section class="corporateteam">
+    <h2>СПЛОЧЁННАЯ КОМАНДА НАЧИНАЕТСЯ С КОРТА</h2>
+    <div class="corporateteam-container">
+        <div class="corporateteam-left">
+            <img src="/static/photo/corporate.jpg" alt="">
+        </div>
+        <div class="corporateteam-right">
+            <h3>ТЕННИС КАК ИНСТРУМЕНТ ДЛЯ РОСТА,ЗДОРОВЬЯ И ПРОДУКТИВНОСТИ</h3>
+            <button class="corporateteam-btn" id="modalTeamm">Записать команду</button>
+        </div>
+    </div>
+</section>
+<section class="corporateteam-quote">
+    <div class="corporateteam-quote-container">
+        <div class="corporateteam-quote-left">
+            <img src="/static/photo/лого.png" alt="CourtLine">
+        </div>
+        <div class="corporateteam-quote-right">
+            <p>В 2026 году 43% сотрудников в России столкнулись с признаками выгорания. Спорт помогает снизить стресс,
+                повысить продуктивность и сохранить команду.</p>
+            <p class="strong-quote"><strong>Школа тенниса «CourtLine» предлагает конкретные решения.</strong></p>
+        </div>
+    </div>
+</section>
+<section class="individual-choice">
+    <div class="choice-container">
+        <div class="choice-content">
+            <div class="left-choice">
+             <img src="/static/photo/corporate-choice.jpg" alt="">
+        </div>
+        <div class="right-choice">
+            <ul class="menu-choice">
+                <li>
+                    <h2>Повышение концентрации и энергии</h2>
+                    <p class="desc-choice">Сотрудники приходят с тренировки с ясной головой и готовностью действовать.</p>
+                </li>
+                 <li>
+                    <h2>Тренировки укрепляют командный дух</h2>
+                    <p class="desc-choice">В теннисе рождаются настоящие командные связи, и потом переносятся в рабочие процессы.</p>
+                </li>
+                 <li>
+                    <h2>Игра как перезагрузка</h2>
+                    <p class="desc-choice">Спорт помогает сбросить напряжение и зарядиться позитивом.</p>
+                </li>
+                 <li>
+                    <h2>Бренд работодателя усиливается</h2>
+                    <p class="desc-choice">Теннис помогает привлекать таланты и поддерживать своих: сильные остаются, лучшие приходят.</p>
+                </li>
+            </ul>
+        </div>
+        </div>
+    </div>
+</section>
+<section class="corporateteam-offers" id="corporateteam-offers-link">
+  <h2 class="corporateteam-offers-title">ЧТО МЫ ПРЕДЛАГАЕМ ДЛЯ ВАШЕЙ КОМАНДЫ</h2>
+  <div class="corporateteam-offers-container">
+    <div class="corporateteam-offers-grid">
+      <div class="corporateteam-offers-card">
+        <h4>Мини группы до 4 человек</h4>
+        <p>Развиваем не только тело, но и внутреннюю опору - уверенность, инициативность и открытость в общении</p>
+        <div class="arrow-btn-corporateteam">↗</div>
+      </div>
+      <div class="corporateteam-offers-card beige">
+        <h4>Тренировки только для вашей команды</h4>
+        <p>Поддержим цели команды: снизим уровень стресса, усилим коммуникацию, раскроем потенциал через спортивный фокус</p>
+      </div>
+      <div class="corporateteam-offers-card">
+        <h4>Эмоции через соревнования</h4>
+        <p>Вдохновим сотрудников на рост, выведем из рутины и поможем увидеть коллег как партнёров.</p>
+        <div class="arrow-btn-corporateteam">↗</div>
+      </div>
+      <div class="corporateteam-offers-card beige">
+        <h4>Выездные кемпы и тимбилдинги</h4>
+        <p>Организуем активный отдых для сплочения команды через движение и эмоции.</p>
+      </div>
+      <div class="corporateteam-offers-card">
+        <h4>Корпоративные тарифы</h4>
+        <p>Сделаем спорт доступным для всех: чтобы командное развитие стало регулярной частью корпоративной культуры</p>
+        <div class="arrow-btn-corporateteam">↗</div>
+      </div>
+      <div class="corporateteam-offers-card beige">
+        <h4>Гибкий график</h4>
+        <p>Интегрируем спорт в ваш рабочий ритм - без сбоев только с приростом продуктивности, с заботой о ритме и задачах каждого</p>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="individual-choice">
+    <div class="choice-container">
+        <div class="choice-content">
+            <div class="left-choice">
+                <ul class="menu-choice">
+                <li>
+                    <h2>Усиливаем команду и укрепляем HR-бренд</h2>
+                </li>
+                 <li>
+                    <h2>Меньше стресса — больше продуктивности</h2>
+                </li>
+                 <li>
+                    <h2>Развиваем корпоративную культуру</h2>
+                </li>
+                 <li>
+                    <h2>Меньше конфликтов — больше общения</h2>
+                </li>
+            </ul>
+        </div>
+        <div class="right-choice">
+            <img src="/static/photo/corporate2.jpg" alt="">
+        </div>
+        </div>
+    </div>
+</section>
+<section class="corporate-process" id="corporate-process-link">
+    <h2 class="corporate-title">ПОД КЛЮЧ: ВСЁ РЕШЕНО И НАСТРОЕНО</h2>
+    <div class="corporate-wrapper">
+        <div class="corporate-steps">
+            <ul>
+                <li>1. Настроим процесс от анкетирования до статистики</li>
+                <li>2. Подберем корт и удобное время</li>
+                <li>3. Соберем группы по уровню и обучим сотрудников</li>
+                <li>4. Сформируем корпоративную сборную</li>
+                <li>5. Проведем турнир и подготовим отчеты</li>
+            </ul>
+            <button class="steps-arrow">↗</button>
+        </div>
+        <div class="corporate-form">
+            <h3>ГОТОВЫ СДЕЛАТЬ ШАГ К ЗДОРОВОЙ И СИЛЬНОЙ КОМАНДЕ?</h3>
+            <p>
+                Оставьте свои контакты и мы свяжемся с вами,
+                чтобы уточнить детали и подготовить персональное
+                предложение для вашей команды.
+            </p>
+            <form>
+                <input type="text" placeholder="ВАШЕ ИМЯ">
+                <input type="tel" placeholder="ТЕЛЕФОН">
+                <button class="corporate-form-btn">Записать команду</button>
+            </form>
+        </div>
+    </div>
+</section>
+<section class="corporateteam-play" id="corporateteam-play-link">
+    <div class="block-down">
+        <h3>ХОТИТЕ ПОИГРАТЬ КОМПАНИЕЙ ИЛИ ПРОСТО ПОЗАНИМАТЬСЯ?</h3>
+        <p>Оставьте заявку на обратный звонок и мы свяжемся с вами в ближайшее время</p>
+        <button class="block-down-btn" id="modalTeamm2">Записаться</button>
+    </div>
+</section>
+{% elif section == 'events' %}
+<div class="line"></div>
+    <div class="bottom-menu">
+    <a href="#events-formats-link">Форматы</a>
+    <a href="#event-trip-details-link">Турниры</a>
+    <a href="#footer-link">Контакты</a>
+</div>
+<section class="events-trip">
+    <div class="events-container">
+        <div class="events-left">
+            <h2>КУДА ЕДЕМ,ГДЕ ИГРАЕМ,ЧТО ПРОВОДИМ-ВСЕ НАШИ СОБЫТИЯ ЗДЕСЬ</h2>
+            <p>Уникальный формат активного отдыха для всех любителей тенниса и приключений без отрыва от работы</p>
+            <img src="/static/photo/events-left2.jpg" alt="">
+            <button onclick="location.href='#schedule-link'" class="events-btn">Посмотреть расписание</button>
+        </div>
+        <div class="events-right">
+             <img src="/static/photo/events-right.jpg" alt="">
+        </div>
+    </div>
+</section>
+<section class="events-trip" id="events-formats-link">
+  <h2 class="events-trip-title">ФОРМАТЫ</h2>
+  <div class="events-wrapper">
+    <div class="events-trip-card">
+      <img src="/static/photo/camps.jpg" alt="">
+      <div class="card-overlay">
+        <h3>Кэмпы</h3>
+        <button id="ModalCampp">Подробнее</button>
+      </div>
+    </div>
+    <div class="events-trip-card">
+      <img src="/static/photo/battle2.jpg" alt="">
+      <div class="card-overlay">
+        <h3>Турниры</h3>
+        <button id="ModalCampp2">Подробнее</button>
+      </div>
+    </div>
+    <div class="events-trip-card">
+      <img src="/static/photo/events.jpg" alt="">
+      <div class="card-overlay">
+        <h3>Мероприятия</h3>
+        <button id="ModalCampp3">Подробнее</button>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="schedule" id="schedule-link">
+    <div class="schedule-container">
+        <h2 class="schedule-title">РАСПИСАНИЕ</h2>
+        <div class="schedule-grid">
+            <div class="schedule-card">
+                <img src="/static/photo/city.jpg" alt="">
+                <div class="schedule-content">
+                    <h3>КЭМП ПОД ЗВЕНИГОРОД</h3>
+                    <p class="date">25–27 МАЯ 2027</p>
+                    <a href="/Zvenigorod">ПОДРОБНЕЕ →</a>
+                </div>
+            </div>
+            <div class="schedule-card">
+                <img src="/static/photo/altai.jpg" alt="">
+                <div class="schedule-content">
+                    <h3>Играем в теннис на Алтае</h3>
+                    <p class="date">5–9 июня 2027</p>
+                    <a href="#">ПОДРОБНЕЕ →</a>
+                </div>
+            </div>
+            <div class="schedule-card">
+                <img src="/static/photo/altai2.jpg" alt="">
+                <div class="schedule-content">
+                    <h3>Играем в падел на Алтае</h3>
+                    <p class="date">9–14 июля 2027</p>
+                    <a href="#">ПОДРОБНЕЕ →</a>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+<section class="event-trip-details" id="event-trip-details-link">
+    <div class="event-trip-gallery">
+        <img id="mainImage" class="main-image" src="/static/photo/event11.jpg" alt="">
+        <div class="thumbnails">
+            <img class="thumb active"
+                 src="/static/photo/event11.jpg"
+                 alt="">
+            <img class="thumb"
+                 src="/static/photo/event22.jpg"
+                 alt="">
+            <img class="thumb"
+                 src="/static/photo/event33.jpg"
+                 alt="">
+            <img class="thumb"
+                 src="/static/photo/event44.jpg"
+                 alt="">
+        </div>
+    </div>
+    <div class="event-trip-info">
+        <h2>ТУРНИРНЫЕ<br>ВОСКРЕСЕНЬЯ</h2>
+        <h3>19 И 26 ИЮЛЯ</h3>
+        <p><strong>Вам точно к нам, если вы:</strong></p>
+        <ul>
+            <li>уже тренируетесь и хотите почувствовать турнирный драйв</li>
+            <li>устали от обычных тренировок и хотите счёт и азарт</li>
+            <li>давно хотели попробовать себя в турнире</li>
+        </ul>
+        <a href="https://t.me/aurora_sidus" target="_blank" class="event-trip-info-btn">
+                    Записаться
+            </a>
+    </div>
+</section>
+<section class="certificate-event">
+    <h1 class="certificate-title">ПОДАРОЧНЫЙ СЕРТИФИКАТ</h1>
+    <div class="certificate-container">
+        <div class="left">
+            <div class="option" data-modal="modal1">
+                <span>ДАРИТЕ ПРОГРЕСС</span>
+                <div class="arrow">↗</div>
+            </div>
+            <div class="option" data-modal="modal2">
+                <span>КАК ХОЧЕТСЯ И <br>СКОЛЬКО ХОЧЕТСЯ</span>
+                <div class="arrow">↗</div>
+            </div>
+            <div class="option" data-modal="modal3">
+                <span>УЧАСТИЕ В КЭМПЕ / ТУРНИРЕ</span>
+                <div class="arrow">↗</div>
+            </div>
+            <p class="description">
+                Сертификат оформляется с персональным посланием и приходит красиво упакованным
+                (электронно или физически).
+            </p>
+        </div>
+        <div class="right">
+            <img src="/static/photo/сертификат.jpg" alt="Сертификат" class="certificate-img">
+        </div>
+    </div>
+</section>
+<section class="gallery">
+    <h2 class="gallery-title">СВОИ В CourtLine УЗНАЮТ СВОИХ</h2>
+    <div class="swiper gallery-slider">
+        <div class="swiper-wrapper">
+            <div class="swiper-slide">
+                <img src="/static/photo/slider.jpeg" alt="">
+            </div>
+            <div class="swiper-slide">
+                <img src="/static/photo/slider77.jpeg" alt="">
+            </div>
+            <div class="swiper-slide">
+                <img src="/static/photo/slider22.jpeg" alt="">
+            </div>
+            <div class="swiper-slide">
+                <img src="/static/photo/slider33.jpeg" alt="">
+            </div>
+            <div class="swiper-slide">
+                <img src="/static/photo/slider44.jpeg" alt="">
+            </div>
+            <div class="swiper-slide">
+                <img src="/static/photo/slider55.jpeg" alt="">
+            </div>
+            <div class="swiper-slide">
+                <img src="/static/photo/slider66.jpeg" alt="">
+            </div>
+        </div>
+        <div class="swiper-button-prev"></div>
+        <div class="swiper-button-next"></div>
+    </div>
+</section>
+{% elif section == 'Zvenigorod' %}
+<section class="Zvenigorod">
+    <div class="Zvenigorod-container">
+        <div class="Zvenigorod-top">
+            <div class="Zvenigorod-left">
+            <h3>Звенигород<br> CortLine</h3>
+            <p>25.05-27.05.2027</p>
+        </div>
+        <div class="Zvenigorod-right">
+            <p>Леса Подмосковья в гармонии с архитектурой<br> старинного Звенигорода и теннисом</p>
+            <div class="Zvenigorod-buttons">
+                <button class="Zvenigorod-btn" id="ModalZvenigorodd">Забронировать мсето</button>
+                <button onclick="location.href='#events-trip-link'" class="Zvenigorod-btn-white">Узнать программу</button>
+            </div>
+        </div>
+        </div>
+        <div class="Zvenigorod-image">
+            <img src="/static/photo/hotel.jpg" alt="">
+                <div class="countdown">
+                    <div class="time-box">
+                        <span id="days">00</span>
+                        <small>дни</small>
+                    </div>
+                    <div class="colon">:</div>
+                    <div class="time-box">
+                        <span id="hours">00</span>
+                        <small>часы</small>
+                    </div>
+                    <div class="colon">:</div>
+                    <div class="time-box">
+                        <span id="minutes">00</span>
+                        <small>минуты</small>
+                    </div>
+                    <div class="colon">:</div>
+                    <div class="time-box">
+                        <span id="seconds">00</span>
+                        <small>секунды</small>
+                    </div>
+                </div>
+        </div>
+    </div>
+</section>
+<section class="corporateteam-offers">
+  <h2 class="corporateteam-offers-title">ОТПУСК С ПОЛЬЗОЙ</h2>
+  <div class="corporateteam-offers-container">
+    <div class="corporateteam-offers-grid">
+      <div class="Zvenigorod-card">
+        <h4>7 часов Тренировок</h4>
+        <p>Семь часов тренировочной практики, с максимальным вниманием на отработку техники удара и тактики игры</p>
+        <div class="numer-card-Zvenigorod">1</div>
+      </div>
+      <div class="Zvenigorod-card green">
+        <h4>Играем в мини-группах</h4>
+        <p>Каждый попадает в комфортную группу — от новичков до уверенно играющих. Никакого стресса.</p>
+        <div class="numer-card-Zvenigorod">2</div>
+      </div>
+      <div class="Zvenigorod-card">
+        <h4>Турнир, который понравится</h4>
+        <p>Турниры играются по уровням. Сможете ли вы победить зависит только от вас! Это настоящий азарт и честная борьба!</p>
+        <div class="numer-card-Zvenigorod">3</div>
+      </div>
+      <div class="Zvenigorod-card green">
+        <h4>ФОРМАТ ПОД КАЖДЫЙ УРОВЕНЬ</h4>
+        <p>Под каждый уровень — свой план игр и нагрузка. Комфортно и новичкам, и тем, кто уже играет.</p>
+        <div class="numer-card-Zvenigorod">4</div>
+      </div>
+      <div class="Zvenigorod-card">
+        <h4>КЭМП В ОКРУЖЕНИИ ПРИРОды</h4>
+        <p>Живём за городом, вдали от шума. Полная перезагрузка, свежий воздух и свой ритм.</p>
+        <div class="numer-card-Zvenigorod">5</div>
+      </div>
+      <div class="Zvenigorod-card green">
+        <h4>Инвентарь всегда с собой</h4>
+        <p>Ракетки и мячи мы берём. Если у вас нет своей — не проблема, всё выдадим.</p>
+        <div class="numer-card-Zvenigorod">6</div>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="tennis-camp">
+    <div class="tennis-camp-container">
+        <h2>ТЕННИСНЫЙ КЭМП В ЗВЕНИГОРОДЕ/ДЕТАЛИ</h2>
+    <div class="tennis-camp-content">
+        <div class="tennis-camp-left">
+        <h4>25-27 мая</h4>
+        <h4>Локация: мо., Одинцовский округ, деревня Ястребки</h4>
+        <p>Отель: Парк-отель Бридж Кантри
+            Расположен всего в 50 км от Москвы, в окружении живописных лесов Подмосковья, в гармонии с
+            архитектурой старинного Звенигорода.</p>
+        <p><strong>Форматы размещения с полным пансионом:</strong></p>
+        <p>Двухместное проживание - от 50 000 р.</p>
+        <p>Одноместное проживание - от 38 000 р.</p>
+        <p>Коттеджи - от 98 000 р. (до 4-х человек)</p>
+        <p>Доп. место - 6000 р.</p>
+        <p><strong>Что входит:</strong></p>
+        <ul class="tennis-camp-format">
+            <li>3 тренировки по1,5ч</li>
+            <li>интенсив по подаче 1 час</li>
+            <li>интерактивы (знакомство и квиз)</li>
+            <li>посещение бани</li>
+            <li>подарки участникам</li>
+            <li>завершающий турнир</li>
+        </ul>
+        <p>Уровни игры: подбираем группы от новичков до продвинутых (до 4 чел. в группе)</p>
+    </div>
+    <div class="tennis-camp-right">
+        <img src="/static/photo/tennis-camp.jpg" alt="">
+            <button class="tennis-camp-btn">До 1 мая<br>Стоимость участия 60.000р/чел</button>
+            <button class="tennis-camp-reserve" id="ModalZvenigorodd2">Забронировать место</button>
+    </div>
+    </div>
+    </div>
+</section>
+<section class="events-trip" id="events-trip-link">
+  <h2 class="events-trip-title">ПРОГРАММА КЭМПА</h2>
+  <div class="events-wrapper">
+    <div class="events-trip-card">
+      <img src="/static/photo/day1.jpg" alt="">
+      <div class="card-overlay">
+        <h3>День 1</h3>
+        <p>Заселение/тренировки/баня и вечер знакомств</p>
+        <button id="ModalCampDay11">Подробнее</button>
+      </div>
+    </div>
+    <div class="events-trip-card">
+      <img src="/static/photo/day2.jpg" alt="">
+      <div class="card-overlay">
+        <h3>День 2</h3>
+        <p>Тренируемся разминаем мозг</p>
+        <button id="ModalCampDay22">Подробнее</button>
+      </div>
+    </div>
+    <div class="events-trip-card">
+      <img src="/static/photo/day3.jpg" alt="">
+      <div class="card-overlay">
+        <h3>День 3</h3>
+        <p>Интенсив по подаче и финальный турнир</p>
+        <button id="ModalCampDay33">Подробнее</button>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="individual-choice">
+    <div class="choice-Zvenigorod-container">
+        <div class="choice-Zvenigorod-content">
+            <div class="left-choice">
+                <ul class="menu-choice">
+                <li>
+                    <h2>НОВИЧКАМ</h2>
+                    <p class="desc-choice">Можно ехать даже без опыта — группы формируются по уровню.</p>
+                </li>
+                 <li>
+                    <h2>С ОПЫТОМ</h2>
+                     <p class="desc-choice">Хорошая нагрузка + турниры + прокачка техники.</p>
+                </li>
+                 <li>
+                    <h2>ЛЮБИТЕЛЯМ ПУТЕШЕСТВИЙ</h2>
+                     <p class="desc-choice">Даёт больше, чем просто тренировки — это состояние жизни.</p>
+                </li>
+            </ul>
+        </div>
+        <div class="right-choice">
+            <img src="/static/photo/zvenigorod-list.jpg" alt="">
+        </div>
+        </div>
+    </div>
+</section>
+<section class="schedule">
+    <div class="schedule-Zvenigorod-container">
+        <h2 class="schedule-title">ТАРИФЫ КЭМПА</h2>
+        <div class="schedule-Zvenigorod-grid">
+            <div class="schedule-Zvenigorod-card">
+                <img src="/static/photo/room3.jpg" alt="">
+                <div class="schedule-content">
+                    <h3>ПРИВЕТ,СОСЕД!</h3>
+                    <p>Номер с двумя отдельными кроватями и соседом по кэмпу!</p>
+                    <p>В стоимость входит спортивный пакет 35.000р и двухмсестное проживание с полным пансионом 25.200р</p>
+                    <p class="price-camp">60.200р</p>
+                    <button class="camp-zvenigorod-btn" id="ModalLivingg">Забронировать</button>
+                </div>
+            </div>
+            <div class="schedule-Zvenigorod-card">
+                <img src="/static/photo/room2.jpg" alt="">
+                <div class="schedule-content">
+                    <h3>ОТДЕЛЬНЫЙ НОМЕР</h3>
+                    <p>Комфортное одноместное проживание для тех, кто любит личное пространство</p>
+                    <p>В стоимость входит спортивный пакет 35.000р и одноместное проживание с полным пансионом 34.200р</p>
+                    <p class="price-camp">69.200р</p>
+                    <button class="camp-zvenigorod-btn" id="ModalLivingg2">Забронировать</button>
+                </div>
+            </div>
+            <div class="schedule-Zvenigorod-card">
+                <img src="/static/photo/house1.jpg" alt="">
+                <div class="schedule-content">
+                    <h3>КОТТЕДЖ С КОМПАНИЕЙ</h3>
+                    <p>Коттедж до 4 человек с двумя отдельными комнатами и санузлами</p>
+                    <p>88.200р за коттедж + спортпакет для каждого участника. При четырех участниках-57.050 с человека</p>
+                    <p class="price-camp">57.050р</p>
+                    <button class="camp-zvenigorod-btn" id="ModalLivingg3">Забронировать</button>
+                </div>
+            </div>
+            <div class="schedule-Zvenigorod-card">
+                <img src="/static/photo/house2.jpg" alt="">
+                <div class="schedule-content">
+                    <h3>КОМНАТА В КОТТЕДЖЕ</h3>
+                    <p>Отдельная комната в коттедже для одного участника</p>
+                    <p>В стоимость входит спортивный пакет 35.000р и проживание с полным пансионом 44.100р</p>
+                    <p class="price-camp">57.050р</p>
+                    <button class="camp-zvenigorod-btn" id="ModalLivingg4">Забронировать</button>
+                </div>
+            </div>
+            <div class="schedule-Zvenigorod-card">
+                <img src="/static/photo/room1.jpg" alt="">
+                <div class="schedule-content">
+                    <h3>ДОПОЛНИТЕЛЬНАЯ КОМНАТА</h3>
+                    <p>Дополнительное место оплачивается отдельно. При участии в тренировках дополнительно
+                        оплачивается спортивный пакет-35. 000h</p>
+                    <p class="price-camp">6.000р</p>
+                    <button class="camp-zvenigorod-btn" id="ModalLivingg5">Забронировать</button>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+<section class="extra-options">
+    <div class="extra-options-container">
+        <h3>ДОПОЛНИТЕЛЬНЫЕ ОПЦИИ</h3>
+        <div class="extra-options-grid">
+            <div class="extra-options-card">
+                <h4>ОТДЫХ И АКТИВНОСТИ ВНЕ ПРОГРАММЫ</h4>
+                <p>На территории отеля каждый найдет чем заняться! Можно поиграть в футбол или воллейбол,
+                    порыбачить, посетить увинную дегустацию, заняться терренкуром и принять лесную ванну!
+                    (мы тоже о таком раньше не слышали)</p>
+            </div>
+             <div class="extra-options-card">
+                <h4>ГИБКИЕ ВАРИАНТЫ РАЗМЕЩЕНИЯ</h4>
+                <p>Можно выбрать формат проживания под себя: одноместный, двухместный или коттедж.
+                    Мы заранее распределим комнаты с учётом ваших пожеланий — чтобы вам было комфортно с первого дня.</p>
+            </div>
+             <div class="extra-options-card">
+                <h4>УЧАСТИЕ В КЭМПЕ БЕЗ ТЕННИСА</h4>
+                <p>Вы можете взять с собой детей, семью, друзей. За это не нужно доплачивать, просто выбирайте вариант
+                    размещения, который вам подходит и приезжайте все вместе!</p>
+            </div>
+             <div class="extra-options-card">
+                <h4>ПОДДЕРЖКА НА КАЖДОМ ЭТАПЕ</h4>
+                <p>Поможем с маршрутом и всеми организационными моментами. Вы отдыхаете — мы обо всём позаботимся.</p>
+            </div>
+        </div>
+    </div>
+</section>
+<section class="FAQ">
+    <h1 class="FAQ-title">Популярные вопросы</h1>
+    <div class="FAQ-container">
+        <div class="FAQ-question">
+            <div class="FAQ-question-title">
+                <h4>Можно ли ехать, если я новичок или давно не играл(а)?</h4>
+                <span class="plus">+</span>
+            </div>
+            <div class="FAQ-question-content">
+                <div class="FAQ-text">
+                    Да. Группы формируются по уровню, поэтому вы будете заниматься в комфортной компании людей с похожей подготовкой.
+                </div>
+            </div>
+        </div>
+        <div class="FAQ-question">
+            <div class="FAQ-question-title">
+                <h4>Я хочу поехать, но у меня нет компании…</h4>
+                <span class="plus">+</span>
+            </div>
+            <div class="FAQ-question-content">
+                <div class="FAQ-text">
+                    Ничего страшного! Многие участники едут впервые и в одиночку. Атмосфера кэмпа располагает к
+                    знакомству, и обычно люди находят «своих» буквально в первый день. Не переживайте, у нас теплое и открытое комьюнити!
+                </div>
+            </div>
+        </div>
+        <div class="FAQ-question">
+            <div class="FAQ-question-title">
+                <h4>Можно ли поехать за компанию, без участия в теннисной программе?</h4>
+                <span class="plus">+</span>
+            </div>
+            <div class="FAQ-question-content">
+                <div class="FAQ-text">
+                    Да, в этот раз берите всех, кого хочется! У нас есть места для тех, кто хочет поехать за компанию
+                    с вами, но не участвовать в теннисной программе. Подробнее можно уточнить у администратора,
+                    оставьте заявку и мы все расскажем!
+                </div>
+            </div>
+        </div>
+        <div class="FAQ-question">
+            <div class="FAQ-question-title">
+                <h4>Что не входит в стоимость?</h4>
+                <span class="plus">+</span>
+            </div>
+            <div class="FAQ-question-content">
+                <div class="FAQ-text">
+Авиа перелет Самара-Москва<br><br>
+<strong>Трансфер от/до отеля</strong><br>
+Вы можете самостоятельно добраться:<br><br>
+1. На машине. Из Москвы поездка займет примерно 1:30 по Новой Риге<br>
+2. На такси<br><br>
+(трансфер школа не предоставляет, но мы постараемся помочь и скооперировать участников, чтобы те, кто поедет на машине захватили тех, кто без машины)
+<br><br>
+<strong>Проживание и питание</strong><br>
+Проживание и питание оплачивается отдельно. Наш менеджер поможет подобрать подходящий вариант размещения и сделает для вас ссылку на оплату со скидкой 10 %
+<br><br>
+<strong>Услуги отеля вне теннисной программы кемпа</strong><br>
+Все услуги и активности, которыми вы можете воспользоваться оплачиваются отдельно, подробнее с ними можно ознакомиться на сайте отеля: https://bridge-country.ru/
+                </div>
+            </div>
+        </div>
+        <div class="FAQ-question">
+            <div class="FAQ-question-title">
+                <h4>Если нет ракетки — что делать?</h4>
+                <span class="plus">+</span>
+            </div>
+            <div class="FAQ-question-content">
+                <div class="FAQ-text">
+                    Мы выдадим вам ракетку и весь необходимый инвентарь.
+                </div>
+            </div>
+        </div>
+        <div class="FAQ-question">
+            <div class="FAQ-question-title">
+                <h4>Сколько мест есть на кэмпе?</h4>
+                <span class="plus">+</span>
+            </div>
+            <div class="FAQ-question-content">
+                <div class="FAQ-text">
+                    До 24 человек в теннисной программе.
+                </div>
+            </div>
+        </div>
+        <div class="FAQ-question">
+            <div class="FAQ-question-title">
+                <h4>Что входит в стоимость участия?</h4>
+                <span class="plus">+</span>
+            </div>
+            <div class="FAQ-question-content">
+                <div class="FAQ-text">
+                    В стоимость включено:<br><br>
+- 3 тренировки по 1,5ч<br>
+- 1 тренировка на подачу 1 час<br>
+- интерактивы (квиз)<br>
+- банный день (в день заезда банный день для всех участников кемпа)<br>
+- подарки участникам<br>
+- финальный турнир
+                </div>
+            </div>
+        </div>
+        <div class="FAQ-question">
+            <div class="FAQ-question-title">
+                <h4>Как лучше добираться?</h4>
+                <span class="plus">+</span>
+            </div>
+            <div class="FAQ-question-content">
+                <div class="FAQ-text">
+                    Вы можете самостоятельно добраться:<br><br>
+1. На машине. Из Москвы поездка займет примерно 1:30 по Новой Риге<br>
+2. На такси<br><br>
+(трансфер школа не предоставляет, но мы постараемся помочь и скооперировать участников, чтобы те, кто поедет на машине захватили тех, кто без машины)
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+{% elif section == 'PrivacyPolicy' %}
+<section class="policy">
+    <div class="policy-container">
+        <h1>Политика конфиденциальности</h1>
+        <div class="policy-card">
+            <h2>1. Общие положения</h2>
+            <p>
+                Настоящая политика обработки персональных данных составлена в соответствии
+                с требованиями Федерального закона от 27.07.2006 №152-ФЗ
+                «О персональных данных» и определяет порядок обработки персональных данных
+                и меры по обеспечению безопасности персональных данных.
+            </p>
+            <p>
+                Оператор ставит своей важнейшей целью и условием осуществления своей деятельности
+                соблюдение прав и свобод человека и гражданина при обработке его персональных данных,
+                в том числе защиты прав на неприкосновенность частной жизни, личную и семейную тайну.
+            </p>
+            <p>
+                Настоящая Политика применяется ко всей информации, которую Оператор может получить
+                о посетителях веб-сайта <strong>CourtLine.рф</strong>.
+            </p>
+            <h2>2. Основные понятия</h2>
+            <ul>
+                <li><strong>Автоматизированная обработка персональных данных</strong> — обработка персональных данных с помощью средств вычислительной техники.</li>
+                <li><strong>Блокирование персональных данных</strong> — временное прекращение обработки персональных данных.</li>
+                <li><strong>Веб-сайт</strong> — совокупность графических и информационных материалов, а также программ для ЭВМ и баз данных, обеспечивающих доступность сайта по адресу <strong>на-кортах.рф</strong>.</li>
+                <li><strong>Информационная система персональных данных</strong> — совокупность содержащихся в базах данных персональных данных и обеспечивающих их обработку информационных технологий и технических средств.</li>
+                <li><strong>Обезличивание персональных данных</strong> — действия, в результате которых невозможно определить принадлежность персональных данных конкретному пользователю.</li>
+                <li><strong>Обработка персональных данных</strong> — любое действие с персональными данными, включая сбор, хранение, использование, передачу, удаление и уничтожение.</li>
+                <li><strong>Оператор</strong> — юридическое или физическое лицо, организующее обработку персональных данных.</li>
+                <li><strong>Персональные данные</strong> — любая информация, относящаяся к пользователю сайта.</li>
+                <li><strong>Пользователь</strong> — любой посетитель сайта.</li>
+                <li><strong>Предоставление персональных данных</strong> — действия по раскрытию персональных данных определённому лицу.</li>
+                <li><strong>Распространение персональных данных</strong> — действия по раскрытию персональных данных неопределённому кругу лиц.</li>
+                <li><strong>Трансграничная передача персональных данных</strong> — передача персональных данных на территорию иностранного государства.</li>
+                <li><strong>Уничтожение персональных данных</strong> — действия, в результате которых персональные данные уничтожаются без возможности восстановления.</li>
+            </ul>
+            <h2>3. Оператор может обрабатывать следующие персональные данные Пользователя</h2>
+            <ul>
+                <li>Фамилия, имя, отчество;</li>
+                <li>Адрес электронной почты;</li>
+                <li>Номер телефона;</li>
+                <li>Обезличенные данные (cookie, Яндекс Метрика, Google Analytics и другие сервисы аналитики).</li>
+            </ul>
+            <h2>4. Цели обработки персональных данных</h2>
+            <p>
+                Цель обработки персональных данных Пользователя — информирование посредством электронной
+                почты, заключение, исполнение и прекращение гражданско-правовых договоров.
+            </p>
+            <p>
+                Пользователь вправе отказаться от получения информационных сообщений,
+                направив письмо на электронную почту
+                <strong>CourtLine@gmail.com</strong>.
+            </p>
+            <p>
+                Обезличенные данные используются исключительно для улучшения качества сайта и анализа поведения пользователей.
+            </p>
+            <h2>5. Правовые основания обработки персональных данных</h2>
+            <p>
+                Оператор обрабатывает персональные данные только после добровольного заполнения пользователем форм сайта.
+                Отправляя форму, пользователь подтверждает своё согласие с настоящей Политикой.
+            </p>
+            <h2>6. Порядок обработки персональных данных</h2>
+            <p>
+                Оператор обеспечивает сохранность персональных данных и принимает необходимые организационные
+                и технические меры для защиты информации.
+            </p>
+            <p>
+                Персональные данные не передаются третьим лицам,
+                кроме случаев, предусмотренных законодательством РФ.
+            </p>
+            <p>
+                Для актуализации или удаления персональных данных пользователь может направить запрос
+                на электронную почту <strong>CourtLine@gmail.com</strong>.
+            </p>
+            <h2>7. Трансграничная передача персональных данных</h2>
+            <p>
+                Передача персональных данных на территорию иностранных государств осуществляется только
+                при соблюдении требований законодательства Российской Федерации.
+            </p>
+            <h2>8. Заключительные положения</h2>
+            <p>
+                По всем вопросам, связанным с обработкой персональных данных,
+                пользователь может обратиться по адресу:
+                <strong>CourtLine@gmail.com</strong>.
+            </p>
+            <p>
+                Политика действует бессрочно до её замены новой редакцией.
+            </p>
+            <p>
+                Актуальная версия всегда доступна по адресу:
+                <strong>CourtLine.рф/policy</strong>.
+            </p>
+        </div>
+    </div>
+</section>
+{% elif section == 'publicOffer' %}
+<section class="policy">
+    <div class="policy-container">
+        <h1>Публичная оферта</h1>
+        <div class="policy-card">
+            <div>
+                <h2>1. Общие положения</h2>
+                <p>
+                    Настоящий документ является публичной офертой на оказание услуг,
+                    размещенных на сайте <strong>CourtLine.рф</strong>.
+                    Запись на тренировку или оплата услуг означает полное согласие
+                    с условиями настоящей оферты.
+                </p>
+            </div>
+            <div>
+                <h2>2. Предмет оферты</h2>
+                <p>
+                    Исполнитель оказывает услуги по организации и проведению
+                    тренировок, спортивных мероприятий и иных услуг,
+                    представленных на сайте.
+                </p>
+            </div>
+            <div>
+                <h2>3. Порядок оказания услуг</h2>
+                <p>
+                    Услуги предоставляются после записи пользователя
+                    и подтверждения со стороны Исполнителя.
+                    Стоимость и условия оказания услуг публикуются на сайте.
+                </p>
+            </div>
+            <div>
+                <h2>4. Права и обязанности сторон</h2>
+                <ul>
+                    <li>Исполнитель обязуется качественно оказать оплаченные услуги.</li>
+                    <li>Заказчик обязуется предоставить достоверные данные при записи.</li>
+                    <li>Заказчик обязуется своевременно оплатить услуги и соблюдать правила посещения.</li>
+                </ul>
+            </div>
+            <div>
+                <h2>5. Оплата услуг</h2>
+                <p>
+                    Оплата осуществляется способами,
+                    указанными на сайте.
+                    Обязательства по оплате считаются исполненными
+                    после поступления денежных средств Исполнителю.
+                </p>
+            </div>
+            <div>
+                <h2>6. Ответственность сторон</h2>
+                <p>
+                    Стороны несут ответственность в соответствии
+                    с законодательством Российской Федерации.
+                </p>
+            </div>
+            <div>
+                <h2>7. Заключительные положения</h2>
+                <p>
+                    Исполнитель вправе изменять условия настоящей оферты.
+                    Актуальная редакция всегда размещается
+                    на сайте <strong>CourtLine.рф</strong>.
+                </p>
+            </div>
+        </div>
+    </div>
+</section>
+{% endif %}
+{% if section == 'padel' %}
+<iframe id="map-padel" src="https://yandex.ru/map-widget/v1/?um=constructor%3A053385bf20934d72c34f85921b92ccb582767ef551ad98ee4ee127d191ccbb11&amp;source=constructor" width="100%" height="450" frameborder="0"></iframe>
+{% elif section == 'Zvenigorod' %}
+<iframe src="https://yandex.ru/map-widget/v1/?um=constructor%3A615915f76d3e99119304c7b7e859b87b2e9831ce116b9dd948dcbbf75b38dd9f&amp;source=constructor" width="100%" height="450" frameborder="0"></iframe>
+{% else %}
+    <iframe id="map-tennis" src="https://yandex.ru/map-widget/v1/?um=constructor%3Afe7829d71a270d64a1696c8ae779a9d1d58b8f4c7cbfc63b9da4fb73c99841ea&amp;source=constructor" width="100%" height="450" frameborder="0"></iframe>
+{% endif %}
+<footer class="footer" id="footer-link">
+    <div class="footer-container">
+        <div class="footer-left">
+            <h3>CourtLine</h3>
+            <p>Лучшие корты для тренировок и игр</p>
+        </div>
+        <div class="footer-center">
+            <div class="footer-link1">
+                <a href="/publicOffer">Оферта</a>
+            </div>
+            <div class="footer-link2">
+                <a href="/PrivacyPolicy">Политика конфиденциальности</a>
+            </div>
+        </div>
+        <div class="footer-right">
+            <a href="https://t.me/aurora_sidus" target="_blank" class="icon telegram">
+                <i class="fa-brands fa-telegram"></i>
+            </a>
+            <a href="https://wa.me/+79878154327" target="_blank" class="icon whatsapp">
+                <i class="fa-brands fa-whatsapp"></i>
+            </a>
+            <a href="https://vk.com/id146486144" target="_blank" class="icon vk">
+                <i class="fa-brands fa-vk"></i>
+            </a>
+            <a href="tel:+79878154327" class="icon phone">
+                <i class="fa-solid fa-phone"></i>
+            </a>
+        </div>
+    </div>
+</footer>
+<a href="https://t.me/aurora_sidus" target="_blank" class="online-btn">
+    Онлайн-<br>запись
+</a>
+<div class="modal" id="modal">
+  <div class="modal-content">
+    <span class="close">&times;</span>
+    <h2 id="modalTitle"></h2>
+    <p id="modalText"></p>
+  </div>
+</div>
+<div class="modal" id="formModal">
+  <div class="modal-content form-modal">
+    <span class="close form-close">&times;</span>
+    <h2>Хочу на пробную<br> тренировку</h2>
+      <p>После оформления заявки мы свяжемся с вами для<br> подтверждения</p>
+    <form class="form" action="/send" method="post">
+      <input type="hidden" id="formModalSource" name="source" value="Хочу на пробную тренировку!">
+      <input type="text" name="name" placeholder="Ваше имя" required>
+      <input type="tel" name="phone" placeholder="Номер телефона" required>
+      <input type="text" name="telegram" placeholder="Ник в Telegram @" required>
+      <select id="coachSelect" name="coach" required>
+        <option value="">Выберите тренера</option>
+        <option>Соловьев Артём</option>
+        <option>Александрова Юлия</option>
+        <option>Егорова Анна</option>
+        <option>Иванов Максим</option>
+        <option>Волкова Алина</option>
+        <option>Смирнов Владимир</option>
+        <option>Морозова Екатерина</option>
+        <option>Кузнецов Сергей</option>
+        <option>Ушаков Вадим</option>
+      </select>
+      <label class="checkbox">
+        <input type="checkbox" required>
+        <span>Я ознакомлен (-на) и согласен (-на) с офертой</span>
+      </label>
+      <button type="submit" class="submit-coach-btn">Отправить</button>
+    </form>
+  </div>
+</div>
+<div class="modal" id="modal1">
+  <div class="modal-content">
+    <span class="close" id="closeModal">&times;</span>
+    <h2>Дарите прогресс</h2>
+    <p>При покупке сертификата на 4 занятия по абонементу<br> — +1 групповое занятие в подарок.</p>
+    <p>При покупке сертификата на 8 занятий по абонементу<br> — +2 групповых занятия в подарок.</p>
+    <form class="form" action="/send" method="post">
+      <input type="hidden" name="source" value="Сертификат">
+      <input type="text" name="name" placeholder="Ваше имя" required>
+      <input type="tel" name="phone" placeholder="Телефон" required>
+      <input type="text" name="telegram" placeholder="Ник в Telegram @" required>
+      <input type="text" name="price" placeholder="Сумма сертификата и количество занятий" required>
+      <input type="text" name="message" placeholder="Послание для близкого" required>
+      <label class="checkbox">
+        <input type="checkbox" required>
+        <span>Я ознакомлен (-на) и согласен (-на) с офертой</span>
+      </label>
+      <button type="submit" class="certificate-btn">Отправить</button>
+    </form>
+  </div>
+</div>
+<div class="modal" id="modal2">
+  <div class="modal-content">
+    <span class="close">&times;</span>
+    <h2>Как хочется и сколько хочется</h2>
+    <p>Вы можете подарить любое количество тренировок или<br> выбрать номинал сертификата — на свой вкус и бюджет.</p>
+    <form class="form" action="/send" method="post">
+      <input type="hidden" name="source" value="Сертификат">
+      <input type="text" name="name" placeholder="Ваше имя" required>
+      <input type="tel" name="phone" placeholder="Телефон" required>
+      <input type="text" name="telegram" placeholder="Ник в Telegram @" required>
+      <input type="text" name="price" placeholder="Сумма сертификата" required>
+      <input type="text" name="message" placeholder="Послание для близкого" required>
+      <label class="checkbox">
+        <input type="checkbox" required>
+        <span>Я ознакомлен (-на) и согласен (-на) с офертой</span>
+      </label>
+      <button type="submit" class="certificate-btn">Отправить</button>
+    </form>
+  </div>
+</div>
+<div class="modal" id="modal3">
+  <div class="modal-content">
+    <span class="close">&times;</span>
+    <h2>Участие в кэмпе или<br> турнире</h2>
+    <p>«CourtLine» — теннис с душой, турниры и кемпы, которые<br> запоминаются. для новичков и опытных игроков
+        и<br> атмосферой, в которую хочется возвращаться.</p>
+    <form class="form"  action="/send" method="post">
+      <input type="hidden" name="source" value="Сертификат">
+      <input type="text" name="name" placeholder="Ваше имя" required>
+      <input type="tel" name="phone" placeholder="Телефон" required>
+      <input type="text" name="telegram" placeholder="Ник в Telegram @" required>
+      <div class="choice-group">
+        <p>Выберите тип участия:</p>
+          <label class="radio">
+            <input type="radio" name="type" value="Кэмп" required>
+            <span>Кэмп</span>
+          </label>
+          <label class="radio">
+            <input type="radio" name="type" value="Турнир">
+            <span>Турнир</span>
+          </label>
+          <label class="radio">
+            <input type="radio" name="type" value="Еще не знаю">
+            <span>Еще не знаю</span>
+          </label>
+      </div>
+      <input type="text" name="message" placeholder="Послание для близкого" required>
+      <label class="checkbox">
+        <input type="checkbox" required>
+        <span>Я ознакомлен (-на) и согласен (-на) с офертой</span>
+      </label>
+      <button type="submit" class="certificate-btn">Отправить</button>
+    </form>
+  </div>
+</div>
+<div class="modal" id="modalhero">
+  <div class="modal-content">
+    <span class="close">&times;</span>
+    <h2>Хочу на пробную<br> тренировку</h2>
+     <p>После оформления заявки мы свяжемся с вами для<br> подтверждения</p>
+    <form class="form"  action="/send" method="post">
+      <input type="hidden" id="modalSource" name="source" value="Хочу на пробную тренировку!">
+      <input type="text" name="name" placeholder="Ваше имя" required>
+      <input type="tel" name="phone" placeholder="Номер телефона" required>
+      <input type="text" name="telegram" placeholder="Ник в Telegram @" required>
+      <label class="checkbox">
+        <input type="checkbox" required>
+        <span>Я ознакомлен (-на) и согласен (-на) с офертой</span>
+      </label>
+      <button type="submit" class="certificate-btn">Отправить</button>
+    </form>
+  </div>
+</div>
+<div class="modal" id="modall">
+  <div class="modal-content">
+    <span class="close">&times;</span>
+    <h2>Хочу на пробную<br> тренировку</h2>
+     <p>После оформления заявки мы свяжемся с вами для<br> подтверждения</p>
+    <form class="form" action="/send" method="post">
+    <input type="hidden" name="source" value="Индивидуальные тренировки">
+      <select id="individualSelect" name="coach" required>
+        <option value="">Выберите тренера</option>
+        <option>Соловьев Артём</option>
+        <option>Александрова Юлия</option>
+        <option>Егорова Анна</option>
+        <option>Иванов Максим</option>
+        <option>Волкова Алина</option>
+        <option>Смирнов Владимир</option>
+        <option>Морозова Екатерина</option>
+        <option>Кузнецов Сергей</option>
+        <option>Ушаков Вадим</option>
+      </select>
+         <div class="choice-group">
+        <p>Выберите:</p>
+          <label class="radio">
+            <input type="radio" name="type" value="Разовая тренировка - 5.500₽" required>
+            <span>Разовая тренировка - 5.500₽</span>
+          </label>
+          <label class="radio">
+            <input type="radio" name="type" value="Блок от 4 тренировок - 5.000₽">
+            <span>Блок от 4 тренировок - 5.000₽</span>
+          </label>
+      </div>
+        <p class="modall-text">Стоимость указана за 1 тренировку длительностью 60 минут. Можно приобрести любое количество тренировок.
+            Ограничений в длительности занятия нет. Блок 4 тренировки = 4 часа игрового времени.</p>
+      <input type="text" name="name" placeholder="Ваше имя" required>
+      <input type="tel" name="phone" placeholder="Номер телефона" required>
+      <input type="text" name="telegram" placeholder="Ник в Telegram @" required>
+      <label class="checkbox">
+        <input type="checkbox" required>
+        <span>Я ознакомлен (-на) и согласен (-на) с офертой</span>
+      </label>
+      <button type="submit" class="certificate-btn">Отправить</button>
+    </form>
+  </div>
+</div>
+<div class="modal" id="modalin">
+  <div class="modal-content">
+    <span class="close">&times;</span>
+    <h2>Хочу на пробную<br> тренировку</h2>
+     <p>После оформления заявки мы свяжемся с вами для<br> подтверждения</p>
+    <form class="form" action="/send" method="post">
+    <input type="hidden" name="source" value="Сплит тренировки">
+      <select id="individualSelectt" name="coach" required>
+        <option value="">Выберите тренера</option>
+        <option>Соловьев Артём</option>
+        <option>Александрова Юлия</option>
+        <option>Егорова Анна</option>
+        <option>Иванов Максим</option>
+        <option>Волкова Алина</option>
+        <option>Смирнов Владимир</option>
+        <option>Морозова Екатерина</option>
+        <option>Кузнецов Сергей</option>
+        <option>Ушаков Вадим</option>
+      </select>
+         <div class="choice-group">
+        <p>Выберите:</p>
+          <label class="radio">
+            <input type="radio" name="type" value="Разовая тренировка 6500₽" required>
+            <span>Разовая тренировка 6500₽</span>
+          </label>
+          <label class="radio">
+            <input type="radio" name="type" value="Блок от 4 тренировок 6000₽">
+            <span>Блок от 4 тренировок 6000₽</span>
+          </label>
+      </div>
+        <p class="modall-text">Стоимость указана за 1 тренировку длительностью 60 минут. Можно приобрести любое количество тренировок.
+            Ограничений в длительности занятия нет. Блок 4 тренировки = 4 часа игрового времени.</p>
+      <input type="text" name="name" placeholder="Ваше имя" required>
+      <input type="tel" name="phone" placeholder="Номер телефона" required>
+      <input type="text" name="telegram" placeholder="Ник в Telegram @" required>
+      <label class="checkbox">
+        <input type="checkbox" required>
+        <span>Я ознакомлен (-на) и согласен (-на) с офертой</span>
+      </label>
+      <button type="submit" class="certificate-btn">Отправить</button>
+    </form>
+  </div>
+</div>
+<div class="modal" id="modalcourt">
+  <div class="modal-content">
+    <span class="close">&times;</span>
+    <h2>Выбрать корт</h2>
+     <p>Оставьте свои контакты. Наш специалист свяжется с вами для согласования занятий на выбранном корте</p>
+    <form class="form"  action="/send" method="post">
+    <input type="hidden" name="source" value="Бронь корта.Индивидуальные занятия">
+      <input type="text" name="name" placeholder="Ваше имя" required>
+      <input type="text" name="court" placeholder="Название корта или адрес" required>
+      <input type="tel" name="phone" placeholder="Номер телефона" required>
+      <input type="text" name="telegram" placeholder="Ник в Telegram @" required>
+      <label class="checkbox">
+        <input type="checkbox" required>
+        <span>Я ознакомлен (-на) и согласен (-на) с офертой</span>
+      </label>
+      <button type="submit" class="certificate-btn">Отправить</button>
+    </form>
+  </div>
+</div>
+<div class="modal" id="modalformat">
+  <div class="modal-content">
+    <span class="close">&times;</span>
+    <h2>Выберете свой абонемент</h2>
+     <p>После оформления заявки мы свяжемся с вами для<br> подтверждения</p>
+     <form class="form"  action="/send" method="post">
+     <input type="hidden" name="source" value="Групповые тренировки 1 час">
+     <input type="text" name="name" placeholder="Ваше имя" required>
+         <div class="choice-group">
+        <p>Абонементы zone 1:</p>
+          <label class="radio">
+            <input type="radio" name="type" value=">4 тренировки - 13.500₽" required>
+            <span>4 тренировки - 13.500₽</span>
+          </label>
+          <label class="radio">
+            <input type="radio" name="type" value="8 тренировок - 25.500₽">
+            <span>8 тренировок - 25.500₽</span>
+          </label>
+          <label class="radio">
+            <input type="radio" name="type" value="12 тренировок - 36.000₽">
+            <span>12 тренировок - 36.000₽</span>
+          </label>
+      </div>
+      <div class="choice-group">
+        <p>Абонементы zone 2:</p>
+          <label class="radio">
+            <input type="radio" name="type" value="4 тренировки - 13.300₽" required>
+            <span>4 тренировки - 13.300₽</span>
+          </label>
+          <label class="radio">
+            <input type="radio" name="type" value="8 тренировок - 28.900₽">
+            <span>8 тренировок - 28.900₽</span>
+          </label>
+          <label class="radio">
+            <input type="radio" name="type" value="12 тренировок - 40.800₽">
+            <span>12 тренировок - 40.800₽</span>
+          </label>
+      </div>
+      <input type="tel" name="phone" placeholder="Номер телефона" required>
+      <input type="text" name="telegram" placeholder="Ник в Telegram @" required>
+      <label class="checkbox">
+        <input type="checkbox" required>
+        <span>Я ознакомлен (-на) и согласен (-на) с офертой</span>
+      </label>
+      <button type="submit" class="certificate-btn">Отправить</button>
+     </form>
+  </div>
+</div>
+<div class="modal" id="modalformat2">
+  <div class="modal-content">
+    <span class="close">&times;</span>
+    <h2>Выберете свой абонемент</h2>
+     <p>После оформления заявки мы свяжемся с вами для<br> подтверждения</p>
+     <form class="form"  action="/send" method="post">
+     <input type="hidden" name="source" value="Групповые тренировки 1,5 часа">
+     <input type="text" name="name" placeholder="Ваше имя" required>
+         <div class="choice-group">
+        <p>Абонементы zone 1:</p>
+          <label class="radio">
+            <input type="radio" name="type" value="4 тренировки - 18.000₽" required>
+            <span>4 тренировки - 18.000₽</span>
+          </label>
+          <label class="radio">
+            <input type="radio" name="type" value="8 тренировок - 34.000₽">
+            <span>8 тренировок - 34.000₽</span>
+          </label>
+          <label class="radio">
+            <input type="radio" name="type" value="12 тренировок - 48.000₽">
+            <span>12 тренировок - 48.000₽</span>
+          </label>
+          <label class="radio">
+            <input type="radio" name="type" value="4 тренировки (120 мин) - 21.600₽">
+            <span>4 тренировки (120 мин) - 21.600₽</span>
+          </label>
+      </div>
+      <div class="choice-group">
+        <p>Абонементы zone 2:</p>
+          <label class="radio">
+            <input type="radio" name="type" value="4 тренировки - 20.700₽" required>
+            <span>4 тренировки - 20.700₽</span>
+          </label>
+          <label class="radio">
+            <input type="radio" name="type" value="8 тренировок - 39.100₽">
+            <span>8 тренировок - 39.100₽</span>
+          </label>
+          <label class="radio">
+            <input type="radio" name="type" value="12 тренировок - 55.200₽">
+            <span>12 тренировок - 55.200₽</span>
+          </label>
+          <label class="radio">
+            <input type="radio" name="type" value="4 тренировки (120 мин) - 25.200₽">
+            <span>4 тренировки (120 мин) - 25.200₽</span>
+          </label>
+          <label class="radio">
+            <input type="radio" name="type" value="8 тренировок (120 мин) - 40.800 ₽">
+            <span>8 тренировок (120 мин) - 40.800 ₽</span>
+          </label>
+      </div>
+      <input type="tel" name="phone" placeholder="Номер телефона" required>
+      <input type="text" name="telegram" placeholder="Ник в Telegram @" required>
+      <label class="checkbox">
+        <input type="checkbox" required>
+        <span>Я ознакомлен (-на) и согласен (-на) с офертой</span>
+      </label>
+      <button type="submit" class="certificate-btn">Отправить</button>
+     </form>
+  </div>
+</div>
+<div class="modaldet" id="modaldetails">
+  <div class="modal-details-content">
+    <span class="close">&times;</span>
+    <h2 id="modalTitledetails"></h2>
+    <p id="modalTextdetails"></p>
+  </div>
+</div>
+<div class="modal" id="modalsubscription">
+  <div class="modal-content">
+    <span class="close">&times;</span>
+    <h2>Выберете свой абонемент</h2>
+     <p>После оформления заявки мы свяжемся с вами для<br> подтверждения</p>
+     <form class="form" action="/send" method="post">
+     <input type="hidden" name="source" value="Падел тренировка 1 час">
+     <input type="text" name="name" placeholder="Ваше имя" required>
+         <div class="choice-group">
+        <p>Абонементы:</p>
+          <label class="radio">
+            <input type="radio" name="type" value="4 тренировки - 14.400₽" required>
+            <span>4 тренировки - 14.400₽</span>
+          </label>
+          <label class="radio">
+            <input type="radio" name="type" value="8 тренировок - 27.200₽">
+            <span>8 тренировок - 27.200₽</span>
+          </label>
+          <label class="radio">
+            <input type="radio" name="type" value="12 тренировок - 38.400₽">
+            <span>12 тренировок - 38.400₽</span>
+          </label>
+      </div>
+      <input type="tel" name="phone" placeholder="Номер телефона" required>
+      <input type="text" name="telegram" placeholder="Ник в Telegram @" required>
+      <label class="checkbox">
+        <input type="checkbox" required>
+        <span>Я ознакомлен (-на) и согласен (-на) с офертой</span>
+      </label>
+      <button type="submit" class="certificate-btn">Отправить</button>
+     </form>
+  </div>
+</div>
+<div class="modal" id="modalsubscription2">
+  <div class="modal-content">
+    <span class="close">&times;</span>
+    <h2>Выберете свой абонемент</h2>
+     <p>После оформления заявки мы свяжемся с вами для<br> подтверждения</p>
+     <form class="form"  action="/send" method="post">
+     <input type="hidden" name="source" value="Падел тренировка 1,5 часа">
+     <input type="text" name="name" placeholder="Ваше имя" required>
+         <div class="choice-group">
+        <p>Абонементы:</p>
+          <label class="radio">
+            <input type="radio" name="type" value="4 тренировки - 18.900₽" required>
+            <span>4 тренировки - 18.900₽</span>
+          </label>
+          <label class="radio">
+            <input type="radio" name="type" value="4 тренировки - 18.900₽">
+            <span>с</span>
+          </label>
+          <label class="radio">
+            <input type="radio" name="type" value="12 тренировок - 50.400₽">
+            <span>12 тренировок - 50.400₽</span>
+          </label>
+      </div>
+      <input type="tel" name="phone" placeholder="Номер телефона" required>
+      <input type="text" name="telegram" placeholder="Ник в Telegram @" required>
+      <label class="checkbox">
+        <input type="checkbox" required>
+        <span>Я ознакомлен (-на) и согласен (-на) с офертой</span>
+      </label>
+      <button type="submit" class="certificate-btn">Отправить</button>
+     </form>
+  </div>
+</div>
+<div class="modal" id="modalsubscription3">
+  <div class="modal-content">
+    <span class="close">&times;</span>
+    <h2>Выберете свой абонемент</h2>
+     <p>После оформления заявки мы свяжемся с вами для<br> подтверждения</p>
+     <form class="form"  action="/send" method="post">
+     <input type="hidden" name="source" value="Падел.Персональные и сплит тренировки">
+     <input type="text" name="name" placeholder="Ваше имя" required>
+         <div class="choice-group">
+        <p>Вид тренировки:</p>
+          <label class="radio">
+            <input type="radio" name="type" value="Персональные" required>
+            <span>Персональные</span>
+          </label>
+          <label class="radio">
+            <input type="radio" name="type" value="Сплит">
+            <span>Сплит</span>
+          </label>
+      </div>
+     <select id="Selectcoaches" name="coach" required>
+        <option value="">Выберите тренера</option>
+        <option>Соловьев Артём</option>
+        <option>Александрова Юлия</option>
+        <option>Егорова Анна</option>
+        <option>Иванов Максим</option>
+      </select>
+     <span>Формат: 1 игрок + тренер (60 мин)</span>
+     <div class="choice-group">
+        <p>Выберете:</p>
+          <label class="radio">
+            <input type="radio" name="type" value="Разовая тренировка - 5.500₽" required>
+            <span>Разовая тренировка - 5.500₽</span>
+          </label>
+          <label class="radio">
+            <input type="radio" name="type" value="Блок от 4 тренировок - 5.000₽">
+            <span>Блок от 4 тренировок - 5.000₽</span>
+          </label>
+      </div>
+      <input type="tel" name="phone" placeholder="Номер телефона" required>
+      <input type="text" name="telegram" placeholder="Ник в Telegram @" required>
+      <label class="checkbox">
+        <input type="checkbox" required>
+        <span>Я ознакомлен (-на) и согласен (-на) с офертой</span>
+      </label>
+      <button type="submit" class="certificate-btn">Отправить</button>
+     </form>
+</div>
+</div>
+<div class="modal" id="modaltour">
+  <div class="modal-content">
+    <span class="close">&times;</span>
+    <h2>Падел-турниры и мероприятия</h2>
+    <p>Для тех, кто хочет почувствовать атмосферу соревнований и игры “на результат”.
+Регулярные любительские турниры “CourtLine” — это драйв, эмоции и новые знакомства.</p>
+    <form class="form"  action="/send" method="post">
+      <input type="hidden" name="source" value="Падел.Участие в турнире Amerikano / Mexicano">
+      <input type="text" name="name" placeholder="Ваше имя" required>
+      <input type="tel" name="phone" placeholder="Телефон" required>
+      <input type="text" name="telegram" placeholder="Ник в Telegram @" required>
+      <button type="submit" class="certificate-btn">Отправить</button>
+    </form>
+   <p>Администратор свяжется с вами для уточнения всех деталей</p>
+  </div>
+</div>
+<div class="modalt" id="modaltournaments">
+  <div class="modal-tournaments-content">
+    <span class="close">&times;</span>
+    <h2 id="modalTitletour"></h2>
+    <p id="modalTexttour"></p>
+  </div>
+</div>
+<div class="modal" id="ModalTeam">
+  <div class="modal-content">
+    <span class="close">&times;</span>
+    <h2>ОПИШИТЕ СВОЙ ЗАПРОС И МЫ ВСЕ УТСРОИМ</h2>
+    <form class="form" action="/send" method="post">
+      <input type="hidden" name="source" value="Корпоративные тренировки">
+      <input type="text" name="name" placeholder="Ваше имя" required>
+      <input type="tel" name="phone" placeholder="Номер телефона" required>
+      <input type="text" name="telegram" placeholder="Ник в Telegram @" required>
+      <select id="modalActivity" name="activity" required>
+        <option value="">Вид активности</option>
+        <option>Тренировки</option>
+        <option>Турнир</option>
+        <option>Кэмп</option>
+      </select>
+      <select id="modalschedule" name="schedule" required>
+        <option value="">График тренировок</option>
+        <option>1 раз в неделю</option>
+        <option>2 раза в неделю и чаще</option>
+      </select>
+      <input type="text" name="people" placeholder="Количество человек" required>
+      <label class="checkbox">
+        <input type="checkbox" required>
+        <span>Я ознакомлен (-на) и согласен (-на) с офертой</span>
+      </label>
+      <button type="submit" class="submit-coach-btn">Отправить</button>
+    </form>
+  </div>
+</div>
+<div class="modal" id="ModalCamp">
+    <div class="modal-camp-content">
+        <span class="close">&times;</span>
+        <img src="/static/photo/modal11.jpg" alt="Корпоративный теннис" class="modal-img">
+        <h2>КЭМПЫ</h2>
+        <p>Это путешествие, где тренировки, отдых и новые впечатления собираются в одно целое.</p>
+    </div>
+</div>
+<div class="modal" id="ModalCamp2">
+    <div class="modal-camp-content">
+        <span class="close">&times;</span>
+        <img src="/static/photo/modal2.jpg" alt="Корпоративный теннис" class="modal-img">
+        <h2>ТУРНИРЫ</h2>
+        <p>Выездные соревнования по большому теннису и паделу — честная игра, драйв и эмоции настоящего матча.
+        Формат для тех, кто хочет проверить себя, попробовать новые тактики и почувствовать азарт корта.</p>
+    </div>
+</div>
+<div class="modal" id="ModalCamp3">
+    <div class="modal-camp-content">
+        <span class="close">&times;</span>
+        <img src="/static/photo/modal3.jpg" alt="Корпоративный теннис" class="modal-img">
+        <h2>МЕРОПРИЯТИЯ</h2>
+        <p>От лёгких выездов и особых событий, которые обьединяют, сплочают и собирают игроков и за пределами корта.
+        Это время, чтобы собраться, поиграть, познакомиться и провести время в дружной атмосфере «CourtLine»</p>
+    </div>
+</div>
+<div class="modal" id="ModalZvenigorod">
+  <div class="modal-content form-modal">
+    <span class="close">&times;</span>
+    <h2>Хочу с вами!</h2>
+      <p>После оформления заявки мы свяжемся с вами для<br> подтверждения</p>
+    <form class="form" action="/send" method="post">
+      <input type="hidden" name="source" value="Звенигород 17.07-19.07.2026. Бронь места">
+      <input type="text" name="name" placeholder="Ваше имя" required>
+      <input type="tel" name="phone" placeholder="Номер телефона" required>
+      <input type="text" name="telegram" placeholder="Ник в Telegram @" required>
+      <label class="checkbox">
+        <input type="checkbox" required>
+        <span>Я ознакомлен (-на) и согласен (-на) с офертой</span>
+      </label>
+      <button type="submit" class="submit-coach-btn">Отправить</button>
+    </form>
+  </div>
+</div>
+<div class="modal" id="ModalCampDay1">
+    <div class="modal-camp-content">
+        <span class="close">&times;</span>
+        <img src="/static/photo/campday1.jpg" alt="" class="modal-img">
+        <h2>1 день</h2>
+        <p>15:00 Заселение</p>
+        <p>17:00-20:00 Тренировки</p>
+        <p>20:00-21:00 Ужин</p>
+        <p>21:00 Банные процедуры и вечер знакомств</p>
+    </div>
+</div>
+<div class="modal" id="ModalCampDay2">
+    <div class="modal-camp-content">
+        <span class="close">&times;</span>
+        <img src="/static/photo/campday2.jpg" alt="" class="modal-img">
+        <h2>2 день</h2>
+        <p>9:00-11:00 Завтрак</p>
+        <p>10:00-13:00 Тренировки</p>
+        <p>13:00-15:00 Обед</p>
+        <p>15:00 Отдых, свободное время</p>
+        <p>17:00-20:00 Тренировки</p>
+        <p>19:00-21:00 Ужин</p>
+        <p>21:00 Квиз</p>
+    </div>
+</div>
+<div class="modal" id="ModalCampDay3">
+    <div class="modal-camp-content">
+        <span class="close">&times;</span>
+        <img src="/static/photo/campday3.jpg" alt="" class="modal-img">
+        <h2>3 день</h2>
+        <p>9:00-11:00 Завтрак</p>
+        <p>10:00 Тренировка подачи</p>
+        <p>11:00 Турнир</p>
+        <p>12:00 Выезд из номеров/коттеджей</p>
+    </div>
+</div>
+<div class="modal" id="ModalLiving">
+  <div class="modal-content">
+    <span class="close">&times;</span>
+    <h2>Вперед к новым достижениям!</h2>
+    <p>После оформления заявки мы свяжемся с вами и расскажем все подробности</p>
+    <form class="form" action="/send" method="post">
+      <input type="hidden" name="source" value="Звенигород.Тариф проживания">
+      <input type="text" name="name" placeholder="Ваше имя" required>
+      <input type="tel" name="phone" placeholder="Номер телефона" required>
+      <input type="text" name="telegram" placeholder="Ник в Telegram @" required>
+      <select id="modalLevel" name="level" required>
+        <option value="">Уровень игры</option>
+        <option>Без опыта</option>
+        <option>С опытом</option>
+        <option>Любитель</option>
+      </select>
+      <select id="modalappartament" name="appartament" required>
+        <option value="">Варианты проживания</option>
+        <option>Одноместное</option>
+        <option>Двухместное</option>
+        <option>Коттедж с компанией</option>
+        <option>Комната в коттедже</option>
+      </select>
+      <label class="checkbox">
+        <input type="checkbox" required>
+        <span>Я ознакомлен (-на) и согласен (-на) с офертой</span>
+      </label>
+      <button type="submit" class="submit-coach-btn">Отправить</button>
+    </form>
+  </div>
+</div>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css">
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <script src="/static/js/main.js"></script>
+</body>
+</html>
